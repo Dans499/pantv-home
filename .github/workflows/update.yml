@@ -1,0 +1,46 @@
+name: Update Netflix home data
+
+on:
+  schedule:
+    # GitHub Actions 使用 UTC；20:00 UTC = 北京时间次日 04:00
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-home-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch TMDB Netflix data
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}
+          # 可选：把生成的文件同时 PUT 到 Alist/WebDAV
+          ALIST_WEBDAV_FILE_URL: ${{ secrets.ALIST_WEBDAV_FILE_URL }}
+          ALIST_USERNAME: ${{ secrets.ALIST_USERNAME }}
+          ALIST_PASSWORD: ${{ secrets.ALIST_PASSWORD }}
+        run: python fetch_netflix.py
+
+      - name: Commit home_data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add home_data.json
+          # generated_at 每次都会变，所以每天一定有一次提交，避免 60 天无提交后 Cron 被暂停
+          git commit -m "chore: update home_data.json ($(date -u +%Y-%m-%d))" || true
+          git push
