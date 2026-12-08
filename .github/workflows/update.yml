@@ -5,6 +5,11 @@ on:
     # GitHub Actions 使用 UTC；20:00 UTC = 北京时间次日 04:00
     - cron: "0 20 * * *"
   workflow_dispatch:
+  push:
+    # 改了抓取脚本/工作流就自动跑一次，省得再手动点 Run
+    paths:
+      - "fetch_netflix.py"
+      - ".github/workflows/update.yml"
 
 permissions:
   contents: write

@@ -23,7 +23,7 @@ from pathlib import Path
 API = "https://api.themoviedb.org/3"
 IMAGE = "https://image.tmdb.org/t/p"
 OUTPUT = Path(__file__).resolve().parent / "home_data.json"
-SECTION_LIMIT = 18
+SECTION_LIMIT = 14
 
 API_KEY = os.environ.get("TMDB_API_KEY", "").strip() or "b0a3e44d50821f9ec2706ace8022ad06"
 BEARER = os.environ.get("TMDB_BEARER_TOKEN", "").strip()
@@ -58,8 +58,8 @@ def api_get(path: str, **params) -> dict:
         return json.loads(response.read().decode("utf-8"))
 
 
-def discover(**params) -> list[dict]:
-    data = api_get("/discover/tv", **params)
+def discover(path: str, **params) -> list[dict]:
+    data = api_get(path, **params)
     return data.get("results", []) or []
 
 
@@ -73,7 +73,13 @@ def first_year(value: str | None) -> int | None:
 
 
 def to_show(item: dict) -> dict | None:
-    title = (item.get("name") or item.get("original_name") or "").strip()
+    title = (
+        item.get("name")
+        or item.get("title")
+        or item.get("original_name")
+        or item.get("original_title")
+        or ""
+    ).strip()
     if not title:
         return None
     poster_path = (item.get("poster_path") or "").strip()
@@ -84,7 +90,7 @@ def to_show(item: dict) -> dict | None:
     return {
         "title": title,
         "searchTitle": title,
-        "year": first_year(item.get("first_air_date")),
+        "year": first_year(item.get("first_air_date") or item.get("release_date")),
         "rating": round(float(rating), 1) if isinstance(rating, (int, float)) else None,
         "overview": (item.get("overview") or "").strip(),
         "posterUrl": poster,
@@ -94,23 +100,22 @@ def to_show(item: dict) -> dict | None:
 
 def build_sections() -> list[dict]:
     recent = (date.today() - timedelta(days=120)).isoformat()
+    # Netflix 在 TMDB 的 provider id = 8；地区用 US（奈飞片库最全的公开区）
     netflix = {
-        "with_watch_providers": "8",  # Netflix
+        "with_watch_providers": "8",
         "watch_region": "US",
     }
     definitions = [
         (
             "netflix",
             "奈飞热剧",
-            {
-                **netflix,
-                "sort_by": "popularity.desc",
-                "vote_count.gte": "20",
-            },
+            "/discover/tv",
+            {**netflix, "sort_by": "popularity.desc", "vote_count.gte": "20"},
         ),
         (
-            "new",
+            "netflix_new",
             "奈飞新剧",
+            "/discover/tv",
             {
                 **netflix,
                 "sort_by": "first_air_date.desc",
@@ -119,8 +124,9 @@ def build_sections() -> list[dict]:
             },
         ),
         (
-            "top",
+            "netflix_top",
             "高分神剧",
+            "/discover/tv",
             {
                 **netflix,
                 "sort_by": "vote_average.desc",
@@ -128,26 +134,112 @@ def build_sections() -> list[dict]:
                 "vote_average.gte": "7.5",
             },
         ),
+        (
+            "us",
+            "美剧",
+            "/discover/tv",
+            {
+                "with_origin_country": "US",
+                "sort_by": "popularity.desc",
+                "vote_count.gte": "50",
+            },
+        ),
+        (
+            "gb",
+            "英剧",
+            "/discover/tv",
+            {
+                "with_origin_country": "GB",
+                "sort_by": "popularity.desc",
+                "vote_count.gte": "20",
+            },
+        ),
+        (
+            "kr",
+            "韩剧",
+            "/discover/tv",
+            {
+                "with_origin_country": "KR",
+                "sort_by": "popularity.desc",
+                "vote_count.gte": "20",
+            },
+        ),
+        (
+            "jp",
+            "日剧",
+            "/discover/tv",
+            {
+                "with_origin_country": "JP",
+                "sort_by": "popularity.desc",
+                "vote_count.gte": "20",
+            },
+        ),
+        (
+            "cn",
+            "华语剧",
+            "/discover/tv",
+            {
+                "with_origin_country": "CN|TW|HK",
+                "sort_by": "popularity.desc",
+                "vote_count.gte": "20",
+            },
+        ),
+        (
+            "anime",
+            "动漫",
+            "/discover/tv",
+            {
+                "with_genres": "16",
+                "sort_by": "popularity.desc",
+                "vote_count.gte": "20",
+            },
+        ),
+        (
+            "doc",
+            "纪录片",
+            "/discover/tv",
+            {
+                "with_genres": "99",
+                "sort_by": "popularity.desc",
+                "vote_count.gte": "10",
+            },
+        ),
+        (
+            "crime",
+            "悬疑犯罪",
+            "/discover/tv",
+            {
+                "with_genres": "9648|80",
+                "sort_by": "popularity.desc",
+                "vote_count.gte": "30",
+            },
+        ),
+        (
+            "movie",
+            "奈飞电影",
+            "/discover/movie",
+            {**netflix, "sort_by": "popularity.desc", "vote_count.gte": "50"},
+        ),
     ]
 
-    seen: set[str] = set()
     sections: list[dict] = []
-    for key, label, params in definitions:
+    for key, label, path, params in definitions:
         try:
-            results = discover(**params)
+            results = discover(path, **params)
         except Exception as exc:  # 单个分类失败不影响其它分类
             print(f"[warn] {label} 拉取失败: {exc}", file=sys.stderr)
             continue
 
         shows: list[dict] = []
+        local_seen: set[str] = set()
         for item in results:
             tmdb_id = str(item.get("id") or "")
-            if not tmdb_id or tmdb_id in seen:
+            if not tmdb_id or tmdb_id in local_seen:
                 continue
             show = to_show(item)
             if not show:
                 continue
-            seen.add(tmdb_id)
+            local_seen.add(tmdb_id)
             shows.append(show)
             if len(shows) >= SECTION_LIMIT:
                 break
