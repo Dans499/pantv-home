@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T15:19:49+00:00",
+  "generated_at": "2026-12-09T04:30:04+00:00",
   "sections": [
     {
       "key": "netflix",
@@ -142,16 +142,16 @@
           "title": "相爱的重量",
           "searchTitle": "相爱的重量",
           "year": 2026,
-          "rating": 9.3,
+          "rating": 9.1,
           "overview": "三代人的爱情故事交织展开。情侣们追寻真爱，努力化解婚姻危机，也不得不面对家庭期望，而过去的选择也影响着他们能否收获幸福。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
+          "posterUrl": "https://image.tmdb.org/t/p/w500/sHqDopp99Q7S07u8maGNaM3aGSy.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/UiEpEAZqJjDhMLiTmiTyL2bNzh.jpg"
         },
         {
           "title": "Pride and Prejudice",
           "searchTitle": "Pride and Prejudice",
           "year": 2026,
-          "rating": 6.1,
+          "rating": 5.7,
           "overview": "改编自简·奥斯汀的同名小说。富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
@@ -160,7 +160,7 @@
           "title": "第二次世界大战：深入敌后",
           "searchTitle": "第二次世界大战：深入敌后",
           "year": 2026,
-          "rating": 6.5,
+          "rating": 6.6,
           "overview": "通过首次公开的修复影像和罕见的亲历者讲述，见证一支美国陆军部队从诺曼底登陆日到欧洲胜利日期间经历战斗、英勇事迹与秘密任务。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/1eqr1WHioGz42NQoAtV5e1Fc3NB.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
@@ -241,7 +241,7 @@
           "title": "镶金理想",
           "searchTitle": "镶金理想",
           "year": 2026,
-          "rating": 6.6,
+          "rating": 6.4,
           "overview": "在这个取材于真实诈骗案的有毒爱情故事中，理想主义的年轻人突然间坐拥亿万身家，而本欲行善的他们却释放出彼此最丑恶的一面。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5onnCXwhOxQhoTLmuYHQjiE3u9L.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
@@ -403,6 +403,15 @@
       "label": "美剧",
       "shows": [
         {
+          "title": "法律与秩序：特殊受害者",
+          "searchTitle": "法律与秩序：特殊受害者",
+          "year": 1999,
+          "rating": 8.0,
+          "overview": "被残忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想用心但每每力有未迨的父母、杵在社会家庭人际边缘人性的灰色地带。SVU每回总是触动那块让人无从防备的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害者、同性恋、精神病患），每个人都多少有些经验感触的亲子、家庭关系。不见得得是多复杂的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了不舍得看到无恢复希望的孩子继续受到病痛折磨而毅然决定停止呼吸器，哪怕这将使自己已因杀罪被起诉的母亲？是以就算这是再滥情的一种搬演、操控，每每总还是让观众溃不成军...",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/aRsqepBpM6QcwiAhOE1fWkpAnO5.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
+        },
+        {
           "title": "辛普森一家",
           "searchTitle": "辛普森一家",
           "year": 1989,
@@ -412,31 +421,22 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg"
         },
         {
-          "title": "犯罪心理",
-          "searchTitle": "犯罪心理",
-          "year": 2005,
-          "rating": 8.3,
-          "overview": "犯罪心理研究小组隶属FBI，他们跨州行动，主要针对连环杀人案，从嫌疑人的犯罪心理和行为模式入手建立人物侧写，圈定罪犯的性别、年龄、职业特征、居住环境乃至成长经历，从而预测罪犯下一步行为，直至缉拿罪犯。他们的成员包括：高智商、强记忆力的少年天才斯拜瑟尔·瑞德博士——负责数据和资料分析；外冷内热的硬汉阿伦·哈奇——沟通能力极强，波多黎各小伙德里克·摩根——强制性犯罪行为专家；打扮招摇的小胖妹佩妮洛普·格西娅——数据库专家，美女媒体联络员JJ等，在老探员戴维·罗西带领下，飞往全美各地，展开一场场缉凶行动。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/drFXG1WmEXqgOcoI5SlxJtSitQA.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg"
-        },
-        {
-          "title": "指环王：力量之戒",
-          "searchTitle": "指环王：力量之戒",
-          "year": 2022,
-          "rating": 7.2,
-          "overview": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到地图的最边缘，这些领土和角色将联手创造传奇，即使他们不在人世后仍流芳百世。\n\n本剧设定在托尔金的《霍比特人》和《指环王》事件前的数千年，将带领观众回到那个年代。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg"
-        },
-        {
-          "title": "菜鸟老警",
-          "searchTitle": "菜鸟老警",
-          "year": 2018,
+          "title": "怪奇物语",
+          "searchTitle": "怪奇物语",
+          "year": 2016,
           "rating": 8.5,
-          "overview": "Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lucy Chen，将会与John有感情发展。Afton Williamson饰演刚被提升为训练警官的Talia Bishop，第一个被指派给她训练的就是菜鸟John﹑ Eric Winter饰演咄咄逼人的训练警官Tim Bradford﹑Richard T. Jones饰演警长Wade Grey，身为警局监管警官的他与John成了死对头。Titus Makin饰演热心的菜鸟Jackson West警官，他父亲是洛杉矶警局的高层指挥官。Alyssa Diaz饰演希望当上警探的训练警官Angela，不过当Jackson West被指派给她时倒成了麻烦，因为他的父亲可是对警局有发言权。Mercedes Mason饰演警监Zoe Andersen，主角那自信无礼的指挥警官。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg"
+          "overview": "1983年，霍金斯小镇男孩威尔神秘失踪，朋友们在寻找他的过程中遇到拥有超能力的女孩“十一”，并发现小镇实验室打开了通往“颠倒世界”的入口。随着怪物、威科纳和隐藏多年的真相接连出现，一群孩子与家人最终踏上拯救霍金斯的道路。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/iTvTODru3s8A4eGqVZzALcipIft.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg"
+        },
+        {
+          "title": "行尸走肉",
+          "searchTitle": "行尸走肉",
+          "year": 2010,
+          "rating": 8.1,
+          "overview": "镇治安官瑞克·格莱姆斯在一次行动中遭受枪击，当他从昏迷中醒来时，发现小镇上阴气沉沉，死尸遍地。更为恐怖的是，有的死尸游走于街头巷尾，嗜血如命，早已化作恐怖的丧尸。从一对幸存的父子口中得知，大批的幸存者早已疏散到亚特兰大市的避难所。为了 找到失踪的妻儿，瑞克只身上路。然而亚特兰大早已沦陷成为死城，丧尸在此占有绝对的统治地位。被丧尸围攻的瑞克得到数名幸存者的救助，经过一番奋力厮杀，他们最终返回到野外的营地。在接下来的日子里，他们不仅要面临丧尸的威胁，更要承受来自灵魂深处的巨大考验……",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kwmHfcb7h8wMndRcAQixvvGSVth.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg"
         },
         {
           "title": "绝命毒师",
@@ -448,13 +448,31 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg"
         },
         {
-          "title": "实习医生格蕾",
-          "searchTitle": "实习医生格蕾",
+          "title": "白宫风云",
+          "searchTitle": "白宫风云",
+          "year": 1999,
+          "rating": 8.3,
+          "overview": "故事讲述了一群白宫幕僚们的工作与爱情生活。通过起伏跌宕的剧情，揭示白宫政治内幕，以及幕僚们在权力、良知、爱情面前的选择。但是不管这些人平日里如何明争暗斗，在关键时刻，他们仍是总统的得力助手，团结的群体，是一切问题迎刃而解的英雄人物。而白宫西翼是美国总统及其幕僚工作的地方。虚构的总统杰克是来自新罕布什尔州的民主党员，他的祖先曾参与签署美国独立宣言，其身上散发出领袖魅力。从早到晚，杰克的幕僚为他在大众及传媒面前应付各种场合。麦利奥为白宫的幕僚长，同时也是杰克的心腹；他的机智和缜密思维让他对国家的动脉随时保持高度警觉。副幕僚长黎祖殊则是个长袖善舞的策略家，不过有时候又太过执己见。新闻秘书祈思静大部分时间要巧妙应付传媒各种尖锐问题。政治顾问甘文迪、总统私人助理杨查理、白宫内阁成员史森美及辛杜比等也是这个来自各种领域的精英分子班子的成员。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/67nEeu5DGCflZUFRiNNySISEtV9.jpg"
+        },
+        {
+          "title": "指环王：力量之戒",
+          "searchTitle": "指环王：力量之戒",
+          "year": 2022,
+          "rating": 7.2,
+          "overview": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到地图的最边缘，这些领土和角色将联手创造传奇，即使他们不在人世后仍流芳百世。\n\n本剧设定在托尔金的《霍比特人》和《指环王》事件前的数千年，将带领观众回到那个年代。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg"
+        },
+        {
+          "title": "犯罪心理",
+          "searchTitle": "犯罪心理",
           "year": 2005,
-          "rating": 8.2,
-          "overview": "西雅图格雷斯医院迎来新一批实习生，梅雷迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需要以良好表现争夺住院医师正式席位。进入医院伊始，梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人，竟然是神经外科医生德立克·舍伯，两人纠葛就此开始；克里斯蒂娜吸引了胸外科医师普雷斯顿·伯克的注意，因为他们同样高傲和野心勃勃；乔治悄悄爱着梅雷迪斯；美丽的伊泽贝尔第一时间掀起流言，一年的实习期注定充满高密度的压力竞争与荷尔蒙……",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/3kI8vHDly1RVE5FrWDozY2Km8fI.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg"
+          "rating": 8.3,
+          "overview": "犯罪心理研究小组隶属FBI，他们跨州行动，主要针对连环杀人案，从嫌疑人的犯罪心理和行为模式入手建立人物侧写，圈定罪犯的性别、年龄、职业特征、居住环境乃至成长经历，从而预测罪犯下一步行为，直至缉拿罪犯。他们的成员包括：高智商、强记忆力的少年天才斯拜瑟尔·瑞德博士——负责数据和资料分析；外冷内热的硬汉阿伦·哈奇——沟通能力极强，波多黎各小伙德里克·摩根——强制性犯罪行为专家；打扮招摇的小胖妹佩妮洛普·格西娅——数据库专家，美女媒体联络员JJ等，在老探员戴维·罗西带领下，飞往全美各地，展开一场场缉凶行动。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/drFXG1WmEXqgOcoI5SlxJtSitQA.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg"
         },
         {
           "title": "安迪·科恩的现场观察",
@@ -464,6 +482,33 @@
           "overview": "布拉沃电视台的高管安迪·科恩与名人和真人秀明星一起畅聊流行文化议题。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg"
+        },
+        {
+          "title": "菜鸟老警",
+          "searchTitle": "菜鸟老警",
+          "year": 2018,
+          "rating": 8.5,
+          "overview": "Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lucy Chen，将会与John有感情发展。Afton Williamson饰演刚被提升为训练警官的Talia Bishop，第一个被指派给她训练的就是菜鸟John﹑ Eric Winter饰演咄咄逼人的训练警官Tim Bradford﹑Richard T. Jones饰演警长Wade Grey，身为警局监管警官的他与John成了死对头。Titus Makin饰演热心的菜鸟Jackson West警官，他父亲是洛杉矶警局的高层指挥官。Alyssa Diaz饰演希望当上警探的训练警官Angela，不过当Jackson West被指派给她时倒成了麻烦，因为他的父亲可是对警局有发言权。Mercedes Mason饰演警监Zoe Andersen，主角那自信无礼的指挥警官。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg"
+        },
+        {
+          "title": "实习医生格蕾",
+          "searchTitle": "实习医生格蕾",
+          "year": 2005,
+          "rating": 8.2,
+          "overview": "西雅图格雷斯医院迎来新一批实习生，梅雷迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需要以良好表现争夺住院医师正式席位。进入医院伊始，梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人，竟然是神经外科医生德立克·舍伯，两人纠葛就此开始；克里斯蒂娜吸引了胸外科医师普雷斯顿·伯克的注意，因为他们同样高傲和野心勃勃；乔治悄悄爱着梅雷迪斯；美丽的伊泽贝尔第一时间掀起流言，一年的实习期注定充满高密度的压力竞争与荷尔蒙……",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/3kI8vHDly1RVE5FrWDozY2Km8fI.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg"
+        },
+        {
+          "title": "办公室",
+          "searchTitle": "办公室",
+          "year": 2005,
+          "rating": 8.6,
+          "overview": "本剧发生在“Dunder Mifflin”纸业公司一家小小分公司的办公室里，在头脑非常脱线的区域经理迈克尔领导下，一群办公室职员的生活每天充满古怪趣味。吉姆是个诙谐、脑子灵活的恶作剧狂人，整天想出不同点子折腾坐对面的学究型同事杜维特，后者每每气恼不已，也在工作上暗自对吉姆使坏，还视他做升职最大竞争对手；吉姆的恶作剧搭档是前台女孩潘，两人制造出无止境的欢笑，但潘已经有了未婚夫，吉姆对她动心也只能发乎情止乎礼。办公司里还有脾气古怪的大龄剩女安吉拉、深受迈克尔歧视的同性恋会计奥斯卡、拼命想融入大家都实习生瑞恩，无论大家性格合拍与否，彼此的共识都是，经理迈克尔是整间屋最大的极品……",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/mzJ5Mlg7aWN8cFzZrBJ0Z6RNBt9.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg"
         },
         {
           "title": "好汉两个半",
@@ -482,51 +527,6 @@
           "overview": "从闹鬼的豪宅到精神病院，从女巫、马戏团到酒店、邪教、末日与外星人，每一季都讲述一个全新的恐怖故事。它不只是制造鬼魂、杀人狂与怪物，更将恐惧藏进家庭、欲望、宗教、政治、疾病与人性之中。看似彼此独立的故事，又通过人物、地点与事件悄然连接，最终构成一个庞大的“美国恐怖宇宙”。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/j2Uix4JYiunJhoiS2DLPYSkOZ8Q.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg"
-        },
-        {
-          "title": "办公室",
-          "searchTitle": "办公室",
-          "year": 2005,
-          "rating": 8.6,
-          "overview": "本剧发生在“Dunder Mifflin”纸业公司一家小小分公司的办公室里，在头脑非常脱线的区域经理迈克尔领导下，一群办公室职员的生活每天充满古怪趣味。吉姆是个诙谐、脑子灵活的恶作剧狂人，整天想出不同点子折腾坐对面的学究型同事杜维特，后者每每气恼不已，也在工作上暗自对吉姆使坏，还视他做升职最大竞争对手；吉姆的恶作剧搭档是前台女孩潘，两人制造出无止境的欢笑，但潘已经有了未婚夫，吉姆对她动心也只能发乎情止乎礼。办公司里还有脾气古怪的大龄剩女安吉拉、深受迈克尔歧视的同性恋会计奥斯卡、拼命想融入大家都实习生瑞恩，无论大家性格合拍与否，彼此的共识都是，经理迈克尔是整间屋最大的极品……",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/mzJ5Mlg7aWN8cFzZrBJ0Z6RNBt9.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg"
-        },
-        {
-          "title": "吸血鬼日记",
-          "searchTitle": "吸血鬼日记",
-          "year": 2009,
-          "rating": 8.3,
-          "overview": "父母遭遇车祸，Elena（妮娜·杜波夫 Nina Dobrev 饰）和弟弟Jeremy搬去与唯一的监护人阿姨Jenna一起生活。在好友Bonnie、Caroline的帮助下，Elena的生活步入正轨，而Jeremy则用毒品来麻痹内心的伤痛。新学期开始，学校来一个英俊的转校生Stefan（伊恩·萨默海尔德 Ian Somerhalder 饰），他和Elena彼此一见倾心，但心底也埋藏着一个黑暗的惊天秘密——他是个吸血鬼。在Elena还不能完全接受真相时，Stefan的吸血鬼哥哥Damon（伊恩·萨默海尔德 Ian Somerhalder 饰）也不期而至，而他的出现也带着不可告人的目的。此时Bonnie也告诉Elena一个秘密——她其实是一个女巫。吸血鬼、女巫，平静的小镇生活即将被打破......",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/gV1X2d0NZMgvrBsZ1Sh1i6MFMHQ.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/cJYLon9ejKJV7ua03ab8Tj9u067.jpg"
-        },
-        {
-          "title": "白宫风云",
-          "searchTitle": "白宫风云",
-          "year": 1999,
-          "rating": 8.3,
-          "overview": "故事讲述了一群白宫幕僚们的工作与爱情生活。通过起伏跌宕的剧情，揭示白宫政治内幕，以及幕僚们在权力、良知、爱情面前的选择。但是不管这些人平日里如何明争暗斗，在关键时刻，他们仍是总统的得力助手，团结的群体，是一切问题迎刃而解的英雄人物。而白宫西翼是美国总统及其幕僚工作的地方。虚构的总统杰克是来自新罕布什尔州的民主党员，他的祖先曾参与签署美国独立宣言，其身上散发出领袖魅力。从早到晚，杰克的幕僚为他在大众及传媒面前应付各种场合。麦利奥为白宫的幕僚长，同时也是杰克的心腹；他的机智和缜密思维让他对国家的动脉随时保持高度警觉。副幕僚长黎祖殊则是个长袖善舞的策略家，不过有时候又太过执己见。新闻秘书祈思静大部分时间要巧妙应付传媒各种尖锐问题。政治顾问甘文迪、总统私人助理杨查理、白宫内阁成员史森美及辛杜比等也是这个来自各种领域的精英分子班子的成员。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/67nEeu5DGCflZUFRiNNySISEtV9.jpg"
-        },
-        {
-          "title": "费城永远阳光灿烂",
-          "searchTitle": "费城永远阳光灿烂",
-          "year": 2005,
-          "rating": 8.2,
-          "overview": "五个自负又不太聪明的朋友经营着费城的一家爱尔兰酒吧。为了金钱、名声、爱情或其他荒唐的理由，他们不断策划各种计划，却总是把事情弄得一团糟。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9jlD7gbJTFlT63GK5ryBBzlMiKl.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/u2K2hyUSds4KzOegsC8Eon9oNf2.jpg"
-        },
-        {
-          "title": "镀金时代",
-          "searchTitle": "镀金时代",
-          "year": 2022,
-          "rating": 7.7,
-          "overview": "年轻的玛丽安·布鲁克从宾州乡下搬到纽约继承大量遗产的姑姑家，并不经意地被卷入了姑姑与富豪邻居的镀金时代社交争斗中。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg"
         }
       ]
     },
@@ -620,7 +620,7 @@
           "searchTitle": "MobLand",
           "year": 2025,
           "rating": 8.7,
-          "overview": "两大黑帮家族的权力争斗将伦敦地下世界卷入战争。作为哈里根家族的“解决者”，哈里·达·索萨周旋于家族、敌人和日益失控的内部矛盾之间。",
+          "overview": "两个敌对的伦敦黑帮家族，哈里根家族与史蒂文森家族争夺大权，展开你死我活的战争，恐怕将推翻帝国并摧毁许多人的人生。危险又英俊的平事人哈里被卷入战局，他很清楚对立势力交锋时人们的忠诚何在。两强交锋时，一定会跨越界线，唯一的可取之处就是不变的信条：家人最重要。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/33Lga6r9lYdjDX1Bty6zV28TlFu.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg"
         },
@@ -694,15 +694,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/a8a8z4aJr40zYgRMfmSESppX2eO.jpg"
         },
         {
-          "title": "再婚皇后",
-          "searchTitle": "再婚皇后",
-          "year": 2026,
-          "rating": 8.8,
-          "overview": "深受爱戴的皇后娜菲尔，与皇帝索本修一同治理着东大帝国。当索本修爱上逃亡奴隶菈丝塔，并要求与娜菲尔离婚时，娜菲尔答应了，但提出一个条件，她必须获得再婚许可，嫁给西王国王子海因里。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/nWuOUzOHrn4VB7zRrrcZQHcB5Vx.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
-        },
-        {
           "title": "两天一夜",
           "searchTitle": "两天一夜",
           "year": 2007,
@@ -710,6 +701,15 @@
           "overview": "《两天一夜》韩国KBS出品的电视综艺节目。2007年8月5日节目正式更名为《Happy Sunday - 两天一夜》（简称《两天一夜》）。\n\n　　节目以“真实体验野生，走遍韩国美丽的地方”为宗旨，成功跻身为韩国家喻户晓的综艺节目。两天一夜于2007年8月5日播放第一集，直到2012年2月26日为第一季的结束。\n\n　　两天一夜制作目的是通过主持人之间的互动、游戏，介绍韩国各地值得一游的地方、美食等等，当中不少地方是正没落、被忽略的，都会因为收视高的两天一夜而被重新带动当地的旅游业。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/id8DadRLPgv38eMVgqFruKbJ112.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/sDoSavurRsckAldstpCvUs30A6P.jpg"
+        },
+        {
+          "title": "再婚皇后",
+          "searchTitle": "再婚皇后",
+          "year": 2026,
+          "rating": 8.8,
+          "overview": "深受爱戴的皇后娜菲尔，与皇帝索本修一同治理着东大帝国。当索本修爱上逃亡奴隶菈丝塔，并要求与娜菲尔离婚时，娜菲尔答应了，但提出一个条件，她必须获得再婚许可，嫁给西王国王子海因里。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/nWuOUzOHrn4VB7zRrrcZQHcB5Vx.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
         },
         {
           "title": "闲着干嘛呢？",
@@ -766,15 +766,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg"
         },
         {
-          "title": "奔跑吧，防弹！",
-          "searchTitle": "奔跑吧，防弹！",
-          "year": 2015,
-          "rating": 8.6,
-          "overview": "《Run BTS!》（《奔跑吧，防弹！》）是一档由防弹少年团（BTS）全员出演的网络综艺节目，目前会不定期在Weverse和YouTube平台免费播出，此前曾在V LIVE平台每周更新并免费供观众观看。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/xxv8Ibs8Anni6qrWkAf60rDsPCu.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/c8dm74uPCMA27iKAR1WnHKTsI9h.jpg"
-        },
-        {
           "title": "模范出租车",
           "searchTitle": "模范出租车",
           "year": 2021,
@@ -782,6 +773,15 @@
           "overview": "一名前特种部队士兵在以出租车公司为幌子的秘密组织工作，为遭受不公的受害者复仇。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/vdBiqgYwedWLDj3Ge5HqLb8T6aY.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/i1SyUHsi45psSH1xy9sM0in8FKJ.jpg"
+        },
+        {
+          "title": "奔跑吧，防弹！",
+          "searchTitle": "奔跑吧，防弹！",
+          "year": 2015,
+          "rating": 8.6,
+          "overview": "《Run BTS!》（《奔跑吧，防弹！》）是一档由防弹少年团（BTS）全员出演的网络综艺节目，目前会不定期在Weverse和YouTube平台免费播出，此前曾在V LIVE平台每周更新并免费供观众观看。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/xxv8Ibs8Anni6qrWkAf60rDsPCu.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/c8dm74uPCMA27iKAR1WnHKTsI9h.jpg"
         },
         {
           "title": "浪漫医生金师傅",
@@ -844,13 +844,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/z0YhJvomqedHF85bplUJEotkN5l.jpg"
         },
         {
-          "title": "航海王",
-          "searchTitle": "航海王",
-          "year": 1999,
-          "rating": 8.8,
-          "overview": "拥有财富、名声、势力，拥有整个世界的海贼王 – 哥尔·D·罗杰，他在临刑前的一句话，让人们趋之若鹜奔向大海。“想要我的财宝吗？想要的话可以全部给你，去找吧！我把所有财宝都放在那里。”于是所有男子汉航向伟大的航路追逐梦想，世界开始迎接“大海贼时代”。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg"
+          "title": "相棒",
+          "searchTitle": "相棒",
+          "year": 2002,
+          "rating": 7.5,
+          "overview": "《相棒》是日本朝日电视台与东映株式会社联合制作的系列刑事电视剧，由老牌演员水谷丰主演，主要讲述杉下右京和他的搭档组成的只有2个人的特命系破解无数疑案的故事。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/nhMLqPtIgVMQhyO1O39YQFdiJAW.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg"
         },
         {
           "title": "死神",
@@ -871,15 +871,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
         },
         {
-          "title": "相棒",
-          "searchTitle": "相棒",
-          "year": 2002,
-          "rating": 7.5,
-          "overview": "《相棒》是日本朝日电视台与东映株式会社联合制作的系列刑事电视剧，由老牌演员水谷丰主演，主要讲述杉下右京和他的搭档组成的只有2个人的特命系破解无数疑案的故事。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/nhMLqPtIgVMQhyO1O39YQFdiJAW.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg"
-        },
-        {
           "title": "忍者乱太郎",
           "searchTitle": "忍者乱太郎",
           "year": 1993,
@@ -889,13 +880,22 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/4fVwc77cov2q9i0szzYhlkAaqza.jpg"
         },
         {
-          "title": "哆啦A梦",
-          "searchTitle": "哆啦A梦",
-          "year": 1979,
-          "rating": 7.7,
-          "overview": "大山羡代版电视动画是《哆啦A梦》第二次动画化，又作朝日电视台版《哆啦A梦》第一期动画（日语:朝日系列第1期）、第二代《哆啦A梦》动画、《哆啦A梦》动画第二版、《哆啦A梦》第二版动画、第二代《哆啦A梦》动画、大山版动画等。是指日本朝日电视台自1979年-2005年之间所制作的哆啦A梦电视动画。\n\n这版本动画因其主角哆啦A梦声优为大山羡代而得名，一共出了1816话，共计1806个故事（有10个分上下两话，其中有29篇计入话数的特别篇）以及哆啦A梦名作剧场的24个故事。其中大部分是以原著漫画为基础的故事，但也有不少（尤其后期）为自创的故事。此外亦有少数改编自藤子．F．不二雄其他漫画如《叮当猫》、《奇天烈大百科》、《大耳鼠》其中姊妹作品的故事。\n\n这段时期《哆啦A梦》在世界各地落地生根，发扬光大，许多人对《哆啦A梦》的印象，便是由此而来。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/wpU1TbyAg3o9xAgWaziv3WZhNY0.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/6oVBODwFvbDJczBFlf4J930jKZg.jpg"
+          "title": "航海王",
+          "searchTitle": "航海王",
+          "year": 1999,
+          "rating": 8.8,
+          "overview": "拥有财富、名声、势力，拥有整个世界的海贼王 – 哥尔·D·罗杰，他在临刑前的一句话，让人们趋之若鹜奔向大海。“想要我的财宝吗？想要的话可以全部给你，去找吧！我把所有财宝都放在那里。”于是所有男子汉航向伟大的航路追逐梦想，世界开始迎接“大海贼时代”。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg"
+        },
+        {
+          "title": "决斗大师",
+          "searchTitle": "决斗大师",
+          "year": 2002,
+          "rating": 6.2,
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/t5ijeKzOukACRktUfbjuMIlqwfr.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/1xlpfYGGFXOlYqQSUlFKEv4hqbt.jpg"
         },
         {
           "title": "全职猎人",
@@ -907,13 +907,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg"
         },
         {
-          "title": "花样少年少女",
-          "searchTitle": "花样少年少女",
-          "year": 2026,
-          "rating": 7.9,
-          "overview": "在美国成长的少女芦屋瑞稀，憧憬跳高选手佐野泉为了见他而转入私立男校樱开学园，然而佐野泉却已经放弃了跳高。瑞稀为了鼓励佐野泉重新跳高，一方面不能暴露自己是女生的身份，一方面却被佐野泉的心吸引了……。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/zCBKDggN5dpYxJejGBobjo60sHe.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg"
+          "title": "哆啦A梦",
+          "searchTitle": "哆啦A梦",
+          "year": 1979,
+          "rating": 7.7,
+          "overview": "大山羡代版电视动画是《哆啦A梦》第二次动画化，又作朝日电视台版《哆啦A梦》第一期动画（日语:朝日系列第1期）、第二代《哆啦A梦》动画、《哆啦A梦》动画第二版、《哆啦A梦》第二版动画、第二代《哆啦A梦》动画、大山版动画等。是指日本朝日电视台自1979年-2005年之间所制作的哆啦A梦电视动画。\n\n这版本动画因其主角哆啦A梦声优为大山羡代而得名，一共出了1816话，共计1806个故事（有10个分上下两话，其中有29篇计入话数的特别篇）以及哆啦A梦名作剧场的24个故事。其中大部分是以原著漫画为基础的故事，但也有不少（尤其后期）为自创的故事。此外亦有少数改编自藤子．F．不二雄其他漫画如《叮当猫》、《奇天烈大百科》、《大耳鼠》其中姊妹作品的故事。\n\n这段时期《哆啦A梦》在世界各地落地生根，发扬光大，许多人对《哆啦A梦》的印象，便是由此而来。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/wpU1TbyAg3o9xAgWaziv3WZhNY0.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/6oVBODwFvbDJczBFlf4J930jKZg.jpg"
         },
         {
           "title": "Re：从零开始的异世界生活",
@@ -1231,15 +1231,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/6tIHF6spOHL5rQ5HoQ3EVyL5uag.jpg"
         },
         {
-          "title": "前线",
-          "searchTitle": "前线",
-          "year": 1983,
-          "rating": 6.5,
-          "overview": "自1983年开始播映的PBS新闻最前线节目。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg"
-        },
-        {
           "title": "全景",
           "searchTitle": "全景",
           "year": 1953,
@@ -1249,13 +1240,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/fv3K9SWlXQaCzVsnh6RnzLu84xA.jpg"
         },
         {
-          "title": "自然",
-          "searchTitle": "自然",
-          "year": 1982,
-          "rating": 7.9,
-          "overview": "《自然》是一部野生动物纪录片，自1982年以来就一直在PBS播出。 《自然》赢得了无数艾美奖。 纪录片探索了许多不同的动物，植物以及自然世界的其他方面。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/dmsnC5rDVGeBvjCUGPXhvoGw5Qx.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/cg5mTWpFagPzHMG887GPKe1kskM.jpg"
+          "title": "前线",
+          "searchTitle": "前线",
+          "year": 1983,
+          "rating": 6.5,
+          "overview": "自1983年开始播映的PBS新闻最前线节目。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg"
         },
         {
           "title": "地平线",
@@ -1267,6 +1258,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/3q7cCjq2cEcYjuOIpL46n11l1Gs.jpg"
         },
         {
+          "title": "自然",
+          "searchTitle": "自然",
+          "year": 1982,
+          "rating": 7.9,
+          "overview": "《自然》是一部野生动物纪录片，自1982年以来就一直在PBS播出。 《自然》赢得了无数艾美奖。 纪录片探索了许多不同的动物，植物以及自然世界的其他方面。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/dmsnC5rDVGeBvjCUGPXhvoGw5Qx.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/cg5mTWpFagPzHMG887GPKe1kskM.jpg"
+        },
+        {
           "title": "美国印象",
           "searchTitle": "美国印象",
           "year": 1988,
@@ -1276,24 +1276,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/6ppfLWu0b7bmiH8AZRqZStT14C7.jpg"
         },
         {
-          "title": "舌尖上的美国",
-          "searchTitle": "舌尖上的美国",
-          "year": 2007,
-          "rating": 6.8,
-          "overview": "主持人盖伊·费里（Guy Fieri）踏上跨国公路之旅，探访美国一些经典的 \"油腻勺子 \"餐馆：小餐馆、汽车餐厅和潜水餐馆，这些餐馆几十年来一直经营得有声有色。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/fPpDR6kw8bA0iZ8a0dUbexVVzn3.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg"
-        },
-        {
-          "title": "Dateline",
-          "searchTitle": "Dateline",
-          "year": 1992,
-          "rating": 6.6,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/xj9zonhdomfBpEhZQmAON5u3CiB.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/4m8QH2C6hBQQ08EgwaOtOv7ATFh.jpg"
-        },
-        {
           "title": "这个老房子",
           "searchTitle": "这个老房子",
           "year": 1979,
@@ -1301,6 +1283,15 @@
           "overview": "",
           "posterUrl": "https://image.tmdb.org/t/p/w500/eKLaK1pivbX2z9aLev8IG2I9WG.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/zBTKswHgCoQ58SUreY1qh94fhFE.jpg"
+        },
+        {
+          "title": "舌尖上的美国",
+          "searchTitle": "舌尖上的美国",
+          "year": 2007,
+          "rating": 6.8,
+          "overview": "主持人盖伊·费里（Guy Fieri）踏上跨国公路之旅，探访美国一些经典的 \"油腻勺子 \"餐馆：小餐馆、汽车餐厅和潜水餐馆，这些餐馆几十年来一直经营得有声有色。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/fPpDR6kw8bA0iZ8a0dUbexVVzn3.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg"
         },
         {
           "title": "Independent Lens",
@@ -1319,6 +1310,15 @@
           "overview": "有没有可能在数千年前智慧生命已经访问过地球，带来了他们的科技，彻底的改变了人类历史发展进程？  由Erich von Daniken撰写，1968年出版的畅销书《诸神的战车》提出了一个“远古外星人”的理论，颠覆了人们对于人类进程的信念。远古洞穴壁画中奇异的生物，秘鲁的飞机跑道遗迹，和印第安文字中所描述的“神的飞行器”这些反常的考古文物只是一小部分被von Daniken引用作为远古外星宇航员早已被我们的祖先所熟知的例证。  本片由von Daniken自己独立制作，《远古外星人》开始了全新的探险，寻找并评估这些证据。专注于最近30年间的最新发现，包括人类进化中不寻常的DNA和从埃及到叙利亚，到南美洲的最新解密的艺术品。这是对于一个从很多方面来说不能全信，但又不能被忽视的理论的一场没有偏向的调查。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/6X2hftdC8y78SKMSgfzeUItqaVq.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/vBk9KQW01pJJfn3wAL2MJgTMch1.jpg"
+        },
+        {
+          "title": "Dateline",
+          "searchTitle": "Dateline",
+          "year": 1992,
+          "rating": 6.6,
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/xj9zonhdomfBpEhZQmAON5u3CiB.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/4m8QH2C6hBQQ08EgwaOtOv7ATFh.jpg"
         }
       ]
     },
@@ -1462,7 +1462,7 @@
           "title": "童话继姐妹",
           "searchTitle": "童话继姐妹",
           "year": 2026,
-          "rating": 7.2,
+          "rating": 7.3,
           "overview": "在这部别具一格、妙趣横生的动作喜剧中，灰姑娘的“邪恶”继姐利莉思偷走了仙女教母昀魔杖，彻底颠覆了我们熟知的童话故事。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
@@ -1516,7 +1516,7 @@
           "title": "卡西莫多：巴黎灵魂",
           "searchTitle": "卡西莫多：巴黎灵魂",
           "year": 2026,
-          "rating": 6.7,
+          "rating": 6.6,
           "overview": "1830 年，霍乱肆虐巴黎。一名因医学实验而遭追捕的驼背人，被裹挟在政治动荡与无望的爱恋之间。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/aynC9gZOtwoyZx05l00wYmSxpqc.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
