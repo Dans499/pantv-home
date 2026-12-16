@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T14:53:45+00:00",
+  "generated_at": "2026-12-16T09:03:34+00:00",
   "sections": [
     {
       "key": "netflix",
@@ -124,13 +124,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/3w1iNNuMiFVDDUyycJoSAFksjc7.jpg"
         },
         {
-          "title": "绝命毒师",
-          "searchTitle": "绝命毒师",
-          "year": 2008,
-          "rating": 9.0,
-          "overview": "高中化学教师沃尔特·怀特被诊断患有晚期癌症，为保障家人经济生活，他与学生杰西制毒贩毒，并逐渐坠落至万劫不复的深渊。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/rqliuvX7NdknSHu5qaSDfESplQi.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg"
+          "title": "全职猎人",
+          "searchTitle": "全职猎人",
+          "year": 2011,
+          "rating": 8.7,
+          "overview": "主人公小杰从小在鲸鱼岛长大，与米特阿姨和阿婆相依为伴。性格开朗的他，有着能与动物沟通的灵性。因为无父无母，小杰将米特阿姨当成自己的生母爱着。直到9岁那一年，小杰在森林里被一位青年男子搭救。从他口中小杰得知自己的父亲还活着而且职业是猎人。在说服米特阿姨之后，小杰独自踏上了寻父的征程。然而世界那么大，在茫茫人海中找到父亲谈何容易？于是，小杰决定成为猎人，从这里开始找寻他父亲的踪迹。靠这样一种信念开始了冒险旅途，并在旅途当中结交好友，不断成长，从而引发了后面的所有故事，引出全职猎人的精彩世界。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/hRirFFQtvBd8i2K2PZazkxF4voD.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg"
         }
       ]
     },
@@ -151,7 +151,7 @@
           "title": "头条背后：琼贝尼特·拉姆齐谋杀案",
           "searchTitle": "头条背后：琼贝尼特·拉姆齐谋杀案",
           "year": 2026,
-          "rating": 7.5,
+          "rating": 7.2,
           "overview": "女儿遇害后，佩茜和约翰·拉姆齐在悲痛中承受着外界的审视与质疑，而一场漏洞百出的调查也在各方冲突和媒体狂热的裹挟下逐渐失控。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
@@ -160,7 +160,7 @@
           "title": "铁窗风暴",
           "searchTitle": "铁窗风暴",
           "year": 2026,
-          "rating": 7.4,
+          "rating": 7.5,
           "overview": "时值1989年刚步入民主的波兰，老练囚犯与政坛新星必须分秒必争，在旧习根深蒂固的墨洛契监狱阻止一场血腥冲突。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
@@ -169,7 +169,7 @@
           "title": "骗世同盟",
           "searchTitle": "骗世同盟",
           "year": 2026,
-          "rating": 5.7,
+          "rating": 5.9,
           "overview": "身无分文又深陷家庭债务的加布里埃尔受够了这样的日子，于是忍不住想和一帮薅客朋友同流合污，靠网络诈骗过上奢华的生活。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/pAl63daEmh67C66aXSQMMGWt93E.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
@@ -197,7 +197,7 @@
           "searchTitle": "Pride and Prejudice",
           "year": 2026,
           "rating": 5.8,
-          "overview": "改编自简·奥斯汀的同名小说。富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。",
+          "overview": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
         },
@@ -205,7 +205,7 @@
           "title": "第二次世界大战：深入敌后",
           "searchTitle": "第二次世界大战：深入敌后",
           "year": 2026,
-          "rating": 6.3,
+          "rating": 6.5,
           "overview": "通过首次公开的修复影像和罕见的亲历者讲述，见证一支美国陆军部队从诺曼底登陆日到欧洲胜利日期间经历战斗、英勇事迹与秘密任务。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/1eqr1WHioGz42NQoAtV5e1Fc3NB.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
@@ -571,6 +571,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/3EGjqKhVHGsvNHvBIbxmqS17Aal.jpg"
         },
         {
+          "title": "古宅老友记",
+          "searchTitle": "古宅老友记",
+          "year": 2019,
+          "rating": 7.9,
+          "overview": "讲述一对年轻夫妻麦克和艾莉森继承了一座古宅，他们本打算把房子重新装修下住进去，没想到这老房子里生活着很多不同历史时期的鬼，由于各自生活的时代不同，他们之间几乎难以沟通，鬼跟鬼、鬼跟人常常闹得不可开交……",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/6YhiRXmgZwnchujYApBxtgbkzN2.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/2FXDdIGjDhEoBkuFk5NhHWLd3VX.jpg"
+        },
+        {
           "title": "神秘博士",
           "searchTitle": "神秘博士",
           "year": 1963,
@@ -578,6 +587,15 @@
           "overview": "博士是一位神秘的时空旅行者，乘坐他的飞船——TARDIS旅行。TARDIS可以把他和他的同伴带到时间和空间的任何地方。无论他走到哪里，都会不可避免地发现邪恶在作祟......",
           "posterUrl": "https://image.tmdb.org/t/p/w500/xinqAmYrZ1TEwowcQhgTkZVtVE0.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/8VWgyQjExeMgeg6Qzv6agduMU1A.jpg"
+        },
+        {
+          "title": "呼叫助产士",
+          "searchTitle": "呼叫助产士",
+          "year": 2012,
+          "rating": 7.6,
+          "overview": "该剧讲述了20世纪50年代在伦敦东区贫困地区工作的一群助产士的生活，根据Jennifer Worth的畅销回忆录改编。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/lOjD0tchHYggfivnVTnQ6sZ924F.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/a600KQ3DdQUQl5LewN5imbL0BaF.jpg"
         },
         {
           "title": "格拉汉姆·诺顿秀",
@@ -625,33 +643,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/6VR8b4e2XsPeIz4HWCLafi8PNAW.jpg"
         },
         {
-          "title": "艾玛镇",
-          "searchTitle": "艾玛镇",
-          "year": 1972,
-          "rating": 4.3,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/4elMyMe6W782VxXr5R1BmWDoqSg.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/kkyrixKwSU6fHCUOD9QJj6XKYmi.jpg"
-        },
-        {
-          "title": "Have I Got News for You",
-          "searchTitle": "Have I Got News for You",
-          "year": 1990,
-          "rating": 7.1,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/gYrG6F8OXBa8C0Lfx10XaZsHKaw.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/jdwwdMhPJKarEiNojEau5YV1drN.jpg"
-        },
-        {
-          "title": "王冠",
-          "searchTitle": "王冠",
-          "year": 2016,
-          "rating": 8.2,
-          "overview": "这部根据真人真事改编的虚构剧集讲述了伊丽莎白二世的故事，以及影响其统治的政治事件和个人经历。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/yndvBGfD2S09kv89uSCHQyDyYWy.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/8VXhcrl5z2I1zEU9X3pkkNrZlD.jpg"
-        },
-        {
           "title": "小猪佩奇",
           "searchTitle": "小猪佩奇",
           "year": 2004,
@@ -659,6 +650,15 @@
           "overview": "佩奇是一只可爱的粉红色小猪，她有一个名叫乔治的弟弟，乔治不喜欢吃蔬菜，最喜欢的东西是巧克力蛋糕和恐龙。猪爸爸有着一个胖胖的大肚子，在一家绘图公司上班，他的上司兔先生的女儿和佩奇同在一间幼儿园上学。猪妈妈喜欢做蛋糕，而它们一家人全部都喜欢的事情，就是穿上各自的靴子，在泥坑里跳来跳去！佩奇和乔治在幼儿园里有着一大群快乐的好朋友们，它们的老师是慈祥善良的羚羊夫人。在老师和朋友们的陪伴下，小猪佩奇的每一天都是如此的快乐和幸福！",
           "posterUrl": "https://image.tmdb.org/t/p/w500/e7qeAsiGBSbu7dxTV3hf4jzjPvF.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg"
+        },
+        {
+          "title": "艾玛镇",
+          "searchTitle": "艾玛镇",
+          "year": 1972,
+          "rating": 4.3,
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/4elMyMe6W782VxXr5R1BmWDoqSg.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/kkyrixKwSU6fHCUOD9QJj6XKYmi.jpg"
         }
       ]
     },
@@ -712,15 +712,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/dgutaqpLcLMoJInkbglyG8cLuji.jpg"
         },
         {
-          "title": "鱿鱼游戏",
-          "searchTitle": "鱿鱼游戏",
-          "year": 2021,
-          "rating": 7.8,
-          "overview": "数百名经济拮据的人接受了一个奇怪的邀请，参加儿童游戏比赛。在这场游戏中，有诱人的奖金，也有致命的高风险。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/inoYYVS8vn6LWo4NRqatVfboYTV.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/2meX1nMdScFOoV4370rqHWKmXhY.jpg"
-        },
-        {
           "title": "超级飞侠",
           "searchTitle": "超级飞侠",
           "year": 2014,
@@ -728,6 +719,15 @@
           "overview": "讲述了飞机机器人乐迪与一群称为“超级飞侠”的小伙伴环游世界，为小朋友递送包裹，并帮助他们解决困难的故事。作品最大的特点是每一集发生的城市都不同，用精美的画面展现了世界多元文化，例如名胜、建筑、语言、节日和美食等。故事传递着善良、勇敢、欢乐和友爱，让孩子跟随乐迪在每一次新的神奇之旅中，可以开阔眼界并认识到多彩绚丽的地球家园。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ozgBKl9sNxlyHeDLx9U99rp6VhP.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg"
+        },
+        {
+          "title": "鱿鱼游戏",
+          "searchTitle": "鱿鱼游戏",
+          "year": 2021,
+          "rating": 7.8,
+          "overview": "数百名经济拮据的人接受了一个奇怪的邀请，参加儿童游戏比赛。在这场游戏中，有诱人的奖金，也有致命的高风险。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/inoYYVS8vn6LWo4NRqatVfboYTV.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/2meX1nMdScFOoV4370rqHWKmXhY.jpg"
         },
         {
           "title": "我的有罪之人",
@@ -748,15 +748,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/fI3m5UjTMyigglkFeQWkPJgFLSC.jpg"
         },
         {
-          "title": "模范出租车",
-          "searchTitle": "模范出租车",
-          "year": 2021,
-          "rating": 8.1,
-          "overview": "一名前特种部队士兵在以出租车公司为幌子的秘密组织工作，为遭受不公的受害者复仇。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/vdBiqgYwedWLDj3Ge5HqLb8T6aY.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/i1SyUHsi45psSH1xy9sM0in8FKJ.jpg"
-        },
-        {
           "title": "信号",
           "searchTitle": "信号",
           "year": 2016,
@@ -764,6 +755,15 @@
           "overview": "一台连接过去与现在的老式无线电，让生活在不同时代的刑警取得联系。他们跨越时空追查陈年悬案，试图揭开真相、改变命运。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg"
+        },
+        {
+          "title": "模范出租车",
+          "searchTitle": "模范出租车",
+          "year": 2021,
+          "rating": 8.1,
+          "overview": "一名前特种部队士兵在以出租车公司为幌子的秘密组织工作，为遭受不公的受害者复仇。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/vdBiqgYwedWLDj3Ge5HqLb8T6aY.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/i1SyUHsi45psSH1xy9sM0in8FKJ.jpg"
         },
         {
           "title": "再婚皇后",
@@ -775,15 +775,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
         },
         {
-          "title": "浪漫医生金师傅",
-          "searchTitle": "浪漫医生金师傅",
-          "year": 2016,
-          "rating": 8.1,
-          "overview": "手术成功率97%、被誉为神之手的外科医生夫勇周因其超凡的天赋和实力而名声大振，并获得“金师傅”的称号。曾经坐拥金钱与名誉的他，却突然从医学界消失，隐居在乡下简陋的石垣医院。在石垣医院里，金师傅与各有原委到来的姜东柱和尹瑞静相遇，并成为了他们的导师。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/3mY7kkXa4HFNLZf7y2E56r7yeEe.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/cmk8d1e1GxrwTaau0Tj4zm1osm0.jpg"
-        },
-        {
           "title": "奔跑吧，防弹！",
           "searchTitle": "奔跑吧，防弹！",
           "year": 2015,
@@ -791,6 +782,15 @@
           "overview": "《Run BTS!》（《奔跑吧，防弹！》）是一档由防弹少年团（BTS）全员出演的网络综艺节目，目前会不定期在Weverse和YouTube平台免费播出，此前曾在V LIVE平台每周更新并免费供观众观看。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/xxv8Ibs8Anni6qrWkAf60rDsPCu.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/c8dm74uPCMA27iKAR1WnHKTsI9h.jpg"
+        },
+        {
+          "title": "百日谎言",
+          "searchTitle": "百日谎言",
+          "year": 2026,
+          "rating": 8.8,
+          "overview": "天才扒手佳景在朝鲜总督府伪装就业100天，作为假密探活跃在朝鲜，最后成为真正的密探的过程以及与朝鲜翻译官泰雄展开浪漫爱情故事的谍报罗曼史电视剧。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg"
         }
       ]
     },
@@ -952,7 +952,7 @@
           "title": "凡人修仙传",
           "searchTitle": "凡人修仙传",
           "year": 2020,
-          "rating": 8.5,
+          "rating": 8.6,
           "overview": "看机智的凡人小子韩立如何稳健发展、步步为营，战魔道、夺至宝、驰骋星海、快意恩仇，成为纵横三界的强者。他日仙界重相逢，一声道友尽沧桑。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ernIpey6ZaqAzaZU0T8UUxJdL0m.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/8NIvQY34tNPc4txNeym2zEYk9ek.jpg"
@@ -988,7 +988,7 @@
           "title": "仙逆",
           "searchTitle": "仙逆",
           "year": 2023,
-          "rating": 8.3,
+          "rating": 8.4,
           "overview": "改编自耳根同名小说《仙逆》，讲述了乡村平凡少年王林以心中之感动，逆仙而修，求的不仅是长生，更多的是摆脱那背后的蝼蚁之身。他坚信道在人为，以平庸的资质踏入修真仙途，历经坎坷风雨，凭着其聪睿的心智，一步一步走向巅峰，凭一己之力，扬名修真界。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/zlJ4dqSnoraUSB821BZEGUcveP9.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/crn53sSGWRZ8wAtEGso52nepEkz.jpg"
@@ -1085,7 +1085,7 @@
           "searchTitle": "恶搞之家",
           "year": 1999,
           "rating": 7.4,
-          "overview": "本剧集讲述了格里芬一家的冒险故事。无知得可爱的皮特及其家庭主妇妻子路易丝居住在罗得岛圆蛤市，他们有三个孩子。最大的孩子梅根与周围人格格不入，而青少年克里斯在面对异性时笨拙而无知。最小的孩子斯图尔特是个天才宝宝，一心想要杀死妈妈并毁灭世界。会说话的狗布莱恩在喝着马提尼酒和解决自己生活问题的同时，控制着斯图尔特。",
+          "overview": "一部病态、扭曲、政治不正确，却又「妙不可言」的动画剧集，讲述问题重重的格里芬一家的种种冒险。笨手笨脚的皮特和任劳任怨的露易丝育有三个孩子：斯图威，聪明却残忍的婴儿，一心要杀死母亲、统治世界；梅格，家里的老大，也是全镇最不受欢迎的女孩；克里斯，排行老二，脑子不太聪明，却对电影满腔热情。还有家里最后一位成员布莱恩：一条会说话的狗，远不只是宠物，它一边啜着马提尼，一边管着斯图威，也理清自己生活里的一堆麻烦。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/gRi80SuiWoTlmBwkznXOSjo8bTS.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg"
         },
@@ -1112,7 +1112,7 @@
           "searchTitle": "美国老爹",
           "year": 2005,
           "rating": 7.0,
-          "overview": "斯坦·史密斯是一名驻扎在弗吉尼亚州兰利瀑布城的中央情报局特工，是一名无可争议的武器专家和自豪的热爱家人的男人。斯坦一直对恐怖活动保持警惕，为了保护他心爱的美国和警戒祖国的安全，他会采取极端行为。只要看看他冰箱上的恐怖警报仪，以及每当吐司弹出时他就要对着烤面包机开枪的即时反应就知道了。",
+          "overview": "本剧聚焦于史密斯一家和他们三位同住伙伴组成的古怪活宝阵容：父亲、丈夫兼养家糊口的斯坦·史密斯；他的另一半、家庭主妇弗朗辛·史密斯；读大学的女儿海莉·史密斯；以及读高中的儿子史蒂夫·史密斯。史密斯家之外，还有三位主要角色：由海莉的男友变成丈夫的杰夫·费舍尔；被困在金鱼身体里的宠物克劳斯；以及最抢眼的那位疯疯癫癫的外星人罗杰——他「满是伪装、厚颜无耻和惊人之举」。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/8Qm0d9Wf34SCblk9hENYbMprKTD.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/iLhBqngZEjmIqVpnAFCsNtfEf3Z.jpg"
         },
@@ -1162,15 +1162,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg"
         },
         {
-          "title": "少年泰坦出击",
-          "searchTitle": "少年泰坦出击",
-          "year": 2013,
-          "rating": 6.4,
-          "overview": "本剧是 DC 经典动画《少年泰坦》的衍生喜剧作品。与前作偏重严肃动作的风格截然不同，本剧聚焦于罗宾（Robin）、星火（Starfire）、钢骨（Cyborg）、渡鸦（Raven）和野兽男孩（Beast Boy）这五位少年超级英雄在“不拯救世界”时的日常生活。\n\n没有了成年人的监督，这些性格各异的青春期英雄们同住在泰坦塔里，闹出了各种啼笑皆非的笑话。从为了争夺电视遥控器而大打出手、疯狂迷恋某种垃圾食品，到应对各种奇葩的超级反派，他们的日常生活中充满了无厘头的幽默、自我恶搞以及对流行文化的疯狂致敬。这是一部轻松、跳脱且极具娱乐性的超级英雄日常喜剧。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/gh1jgxzwaWAbHMcGyJF2kAwspET.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg"
-        },
-        {
           "title": "全职猎人",
           "searchTitle": "全职猎人",
           "year": 2011,
@@ -1187,6 +1178,15 @@
           "overview": "讲述科罗拉多州南方公园小镇上，斯坦、凯尔、卡特曼和肯尼四个孩子的生活。他们不断卷入超自然事件、社会冲突和各种荒诞危机，并以孩子的视角面对成年人世界中的政治、宗教、文化和社会问题。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/aqroh5nCMtxWFKjXEhrqXpe1HPO.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg"
+        },
+        {
+          "title": "奇迹少女",
+          "searchTitle": "奇迹少女",
+          "year": 2015,
+          "rating": 8.1,
+          "overview": "《奇迹少女》是一部以“超级英雄”为主题的三维动作喜剧动画系列片。自2015年9月首播以来，系列动画片已发行至在120多个国家，在Disney、Netflix、Gloob、Televisa、TFI、POP、ABC等国际知名主流媒体平台热播，长期占据电视台和新媒体榜首。 本片讲述了两名看似寻常，实则拥有秘密身份的青少年的冒险故事。他们日常的身份是学生——马丽娜和艾俊，但当危险迫近他们心爱的光之城——巴黎的时候，他们就会变身成超级英雄奇迹少女和黑猫罗尔。他们能否在每一次危机中战胜未知的敌人，保护好这座美丽的城市呢？",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/wpHrxkJzXJAFOeNUh2phKdxdJ6L.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg"
         }
       ]
     },
@@ -1213,15 +1213,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/agKG106qEyccmflyi3zwHywuOtR.jpg"
         },
         {
-          "title": "空中浩劫",
-          "searchTitle": "空中浩劫",
-          "year": 2003,
-          "rating": 8.2,
-          "overview": "本节目以模拟演出的方式，分别以乘客、机师等不同人的视角，从事故发生前一段时间到事故发生、后续善后及调查为止，重现事件的整个过程。在片中会穿插对于乘客及机师的访谈（若有生还者愿意受访时）或播放航空交通管制录音（若有事故发生时录音，且相关单位允许公开时），另外也会访问空难调查人员、目击者、相关人员的家属等。取材以事故调查报告及相关新闻报导为主；若因调查单位不公开报告以致无法取得事故调查报告时，则会征询相关专家的说法以拼凑出全貌。同时，为了让观众了解相关事故的发生原因，片中会加入相关航空知识的简介。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/92yeBFXbhhsExHz7OhY60gxbshd.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/vxGd8N7Vyfi49xhxZexEXQhRW7O.jpg"
-        },
-        {
           "title": "新星",
           "searchTitle": "新星",
           "year": 1974,
@@ -1231,13 +1222,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/6tIHF6spOHL5rQ5HoQ3EVyL5uag.jpg"
         },
         {
-          "title": "全景",
-          "searchTitle": "全景",
-          "year": 1953,
-          "rating": 6.3,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/2559yxjK49kF9sL8mdIEp757VpK.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/fv3K9SWlXQaCzVsnh6RnzLu84xA.jpg"
+          "title": "空中浩劫",
+          "searchTitle": "空中浩劫",
+          "year": 2003,
+          "rating": 8.2,
+          "overview": "本节目以模拟演出的方式，分别以乘客、机师等不同人的视角，从事故发生前一段时间到事故发生、后续善后及调查为止，重现事件的整个过程。在片中会穿插对于乘客及机师的访谈（若有生还者愿意受访时）或播放航空交通管制录音（若有事故发生时录音，且相关单位允许公开时），另外也会访问空难调查人员、目击者、相关人员的家属等。取材以事故调查报告及相关新闻报导为主；若因调查单位不公开报告以致无法取得事故调查报告时，则会征询相关专家的说法以拼凑出全貌。同时，为了让观众了解相关事故的发生原因，片中会加入相关航空知识的简介。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/92yeBFXbhhsExHz7OhY60gxbshd.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/vxGd8N7Vyfi49xhxZexEXQhRW7O.jpg"
         },
         {
           "title": "前线",
@@ -1249,6 +1240,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg"
         },
         {
+          "title": "全景",
+          "searchTitle": "全景",
+          "year": 1953,
+          "rating": 6.3,
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/2559yxjK49kF9sL8mdIEp757VpK.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/fv3K9SWlXQaCzVsnh6RnzLu84xA.jpg"
+        },
+        {
           "title": "地平线",
           "searchTitle": "地平线",
           "year": 1964,
@@ -1256,15 +1256,6 @@
           "overview": "《地平线》讲述了惊人的科学故事，揭开了神秘的面纱，揭示了你从未见过的世界。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/uX8pic7asQBdnwMB9QjPvTsn1Dw.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/3q7cCjq2cEcYjuOIpL46n11l1Gs.jpg"
-        },
-        {
-          "title": "美国印象",
-          "searchTitle": "美国印象",
-          "year": 1988,
-          "rating": 6.5,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/lEnbc7LXmutB4am7XovZDPd5esT.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/6ppfLWu0b7bmiH8AZRqZStT14C7.jpg"
         },
         {
           "title": "自然",
@@ -1276,6 +1267,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/cg5mTWpFagPzHMG887GPKe1kskM.jpg"
         },
         {
+          "title": "美国印象",
+          "searchTitle": "美国印象",
+          "year": 1988,
+          "rating": 6.5,
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/lEnbc7LXmutB4am7XovZDPd5esT.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/6ppfLWu0b7bmiH8AZRqZStT14C7.jpg"
+        },
+        {
           "title": "这个老房子",
           "searchTitle": "这个老房子",
           "year": 1979,
@@ -1283,6 +1283,15 @@
           "overview": "",
           "posterUrl": "https://image.tmdb.org/t/p/w500/eKLaK1pivbX2z9aLev8IG2I9WG.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/zBTKswHgCoQ58SUreY1qh94fhFE.jpg"
+        },
+        {
+          "title": "Dateline",
+          "searchTitle": "Dateline",
+          "year": 1992,
+          "rating": 6.6,
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/xj9zonhdomfBpEhZQmAON5u3CiB.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/4m8QH2C6hBQQ08EgwaOtOv7ATFh.jpg"
         },
         {
           "title": "远古外星人",
@@ -1303,22 +1312,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg"
         },
         {
-          "title": "Dateline",
-          "searchTitle": "Dateline",
-          "year": 1992,
-          "rating": 6.6,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/xj9zonhdomfBpEhZQmAON5u3CiB.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/4m8QH2C6hBQQ08EgwaOtOv7ATFh.jpg"
-        },
-        {
-          "title": "流言终结者",
-          "searchTitle": "流言终结者",
-          "year": 2003,
+          "title": "Snapped",
+          "searchTitle": "Snapped",
+          "year": 2004,
           "rating": 7.8,
-          "overview": "一个由澳大利亚电视制作人Peter Rees开创的Discovery Channel电视系列。他发掘了主创的Jamie和Adam二人组。这是一个记录片形式的电视系列剧，大概可以划到\"揭密/科学试验/特技\"一类。由主持人Jamie和Adam两人为观众揭露/戳穿当代街头巷尾流传的各种“神话”的秘密。每一集的内容包含3个“神话”，内容包括各种互联网上的谣传，一些在社会上广为流传的伪“常识”，历史事件等等，但更多的还是与好莱坞电影上常见的一些镜头有关。比如：在加油站打手机到底会不会引发爆炸；电影里面的人被一群匪徒追杀，跳到水里就不会被子弹打伤，这是否可信；传说中杀人不留痕迹的“冰子弹”到底是否可行；富兰克林的风筝实验是否真实；人的叫声能否击碎玻璃；（像电影上那样）开枪能否把门锁打烂……等等。每期节目的最后会对每个“神话”题目给出“Busted（被揭穿）”、“Plausible（半真半假）”、“Confirmed（被证实）”三种评价。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/lvRnMu00NLGiTPijGZg9CRF3nuY.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/hjtCNgiDAChuDNtXdy8aSGvAg7.jpg"
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/46YGiC5kJhX6ArAwOR8ONwCTgck.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/2JnYs1mNl63cfwPPqlnwZwsF74r.jpg"
         }
       ]
     },
@@ -1435,6 +1435,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg"
         },
         {
+          "title": "大楼里只有谋杀",
+          "searchTitle": "大楼里只有谋杀",
+          "year": 2021,
+          "rating": 8.4,
+          "overview": "三个陌生人同样痴迷真实罪案，转眼却发现自己已卷入其中一桩。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/sZo4XGjnbCVAnEE9KSFD0X5Go3d.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
+        },
+        {
           "title": "寻踪者",
           "searchTitle": "寻踪者",
           "year": 2024,
@@ -1442,15 +1451,6 @@
           "overview": "改编自杰弗里·迪弗的畅销小说《The Never Game》。科尔特·肖是一名独行生存专家，游走各地寻找失踪者并领取悬赏。他凭借敏锐直觉、特殊技能和团队协助，调查危险案件、揭开隐藏真相，为陷入困境的人带来答案。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/lfERluhGc1luwkZJCWUBE8gI71U.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg"
-        },
-        {
-          "title": "名侦探柯南",
-          "searchTitle": "名侦探柯南",
-          "year": 1996,
-          "rating": 8.0,
-          "overview": "高中生侦探工藤新一与毛利兰在游乐园游玩时发现两个行动诡异的黑衣男子，便跟踪他们，不料被灌下一种叫「APTX4869」的神秘毒药，然而因为药物副作用，新一的身体竟回到孩童状态。为不使周围的人受到牵连，他化名为「江户川柯南」，寄住在毛利兰家中，用阿笠博士发明的手表型麻醉枪让毛利小五郎睡着，接着用蝴蝶结变声器模仿他的声音来进行推理，解决了许多案件，并一直寻找着黑衣组织的人的下落，希望有朝一日将其绳之以法，并变回原来的样子。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/mCfswh8wgMW8rzUrSEdviUGu5Ax.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
         }
       ]
     },
@@ -1471,9 +1471,9 @@
           "title": "以他人之名",
           "searchTitle": "以他人之名",
           "year": 2026,
-          "rating": 8.0,
-          "overview": "平安夜清晨，一名男子走进警局，供认自己杀了两三个人。然而，比这番供述更令人费解的是，他为何选择在此时自首，又想通过认罪达到什么目的？随着调查展开，他的故事很快与另一桩看似早已结案、却处处违背常理的案件交织在一起。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9xXVga5O4VKuJuwCDH4BXbgpYfd.jpg",
+          "rating": 7.9,
+          "overview": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
         },
         {
@@ -1486,15 +1486,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg"
         },
         {
-          "title": "童话继姐妹",
-          "searchTitle": "童话继姐妹",
-          "year": 2026,
-          "rating": 7.4,
-          "overview": "在这部别具一格、妙趣横生的动作喜剧中，灰姑娘的“邪恶”继姐利莉思偷走了仙女教母昀魔杖，彻底颠覆了我们熟知的童话故事。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
-        },
-        {
           "title": "爆裂鼓手",
           "searchTitle": "爆裂鼓手",
           "year": 2014,
@@ -1502,6 +1493,15 @@
           "overview": "年轻的爵士鼓手安德鲁·奈曼就读于全国顶尖的音乐学院，师从令人畏惧的爵士乐导师特伦斯·弗莱彻，在成为顶尖爵士鼓手的道路上奋力挣扎。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/wOBIYg8cJUNumlBGyUk47Sw4olf.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg"
+        },
+        {
+          "title": "童话继姐妹",
+          "searchTitle": "童话继姐妹",
+          "year": 2026,
+          "rating": 7.4,
+          "overview": "在这部别具一格、妙趣横生的动作喜剧中，灰姑娘的“邪恶”继姐利莉思偷走了仙女教母昀魔杖，彻底颠覆了我们熟知的童话故事。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
         },
         {
           "title": "黑球",
