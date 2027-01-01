@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T00:47:14+00:00",
+  "generated_at": "2027-01-01T01:04:39+00:00",
   "sections": [
     {
       "key": "netflix",
@@ -14,6 +14,15 @@
           "overview": "真新镇的少年年满10岁之后，就可以得到训练宝可梦的资格。10岁的少年小智以成为最厉害的宝可梦大师为目标，即将踏上修行之旅。小智因为早上赖床迟到，险些失去挑选最初的宝可梦的资格，无奈下他领走了一只被挑剩下的宝可梦——皮卡丘。皮卡丘又名电鼠，虽然长相可爱，但性格含羞内向却又不亲近人类，稍有不满就乱放电电人，暴躁的脾气让小智吃尽了苦头。大木博士把宝可梦图鉴和精灵球作为践行礼物送给了小智。在小智和皮卡丘的前方，宝可梦的世界有许多谜题和探险在等着他们，迎接他们的到底是光明还是黑暗，小智能否如愿成为宝可梦大师呢？",
           "posterUrl": "https://image.tmdb.org/t/p/w500/gemtXLOh5qM39jrLxYFPt7knrUU.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg"
+        },
+        {
+          "title": "律政巨人",
+          "searchTitle": "律政巨人",
+          "year": 2016,
+          "rating": 7.6,
+          "overview": "曾经叱咤法庭的律师比利·麦克布莱德，如今事业尽毁、意志消沉。当他重新拿起法律武器，接连挑战权势滔天的企业与利益集团，在追寻真相、伸张正义的过程中，也不得不面对自己的过去与内心困境。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/Agr1CId69UdE8DcGiyL1iNsCYlo.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/ypWZ3iWt16kOoXfaD7KzgPqa8Bl.jpg"
         },
         {
           "title": "刑事侦查局",
@@ -34,13 +43,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg"
         },
         {
-          "title": "律政巨人",
-          "searchTitle": "律政巨人",
-          "year": 2016,
+          "title": "海军罪案调查处",
+          "searchTitle": "海军罪案调查处",
+          "year": 2003,
           "rating": 7.6,
-          "overview": "曾经叱咤法庭的律师比利·麦克布莱德，如今事业尽毁、意志消沉。当他重新拿起法律武器，接连挑战权势滔天的企业与利益集团，在追寻真相、伸张正义的过程中，也不得不面对自己的过去与内心困境。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/Agr1CId69UdE8DcGiyL1iNsCYlo.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/ypWZ3iWt16kOoXfaD7KzgPqa8Bl.jpg"
+          "overview": "NCIS（海军犯罪调查机构）是一部关于一支特工小组的动作剧集，这支小组隶属五角大楼的特别部门，肩负着调查任何有一丝证据证明与海军及海军陆战队人员有关的犯罪，且不论其级别或职位的高低。领导这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调查员与审问员是个机智、强硬并且为了完成任务愿意打破常规的人。直接受Gibbs领导的是Anthony DiNozzo特工，作为一名前重案组探员，其出色的本能来自于大量的调查经验。之后加入他们俩的是Kate Todd，一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。还有从事技术分析工作的Abby Sciuto，是一名天才科学家，她那黑色幽默与哥特风格的装扮相得益彰。新加入小队的是Timothy McGee，麻省理工学院（MIT，剧中经常会提到）的毕业生，他对电脑的精通使他在Gibbs率领的小组中成为一名见习特工。在小组背后默默支持的是法医Donald \\\"Ducky\\\" Mallard，他见多识广。从谋杀、间谍活动到恐怖活动、盗窃潜艇，这些特工们为了调查所有与海军及海军陆战队相关的犯罪活动，足迹遍布全世界。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/eNvZwtRpfdCFRECiaRfuC1DrVIu.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg"
         },
         {
           "title": "名侦探柯南",
@@ -52,13 +61,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
         },
         {
-          "title": "海军罪案调查处",
-          "searchTitle": "海军罪案调查处",
-          "year": 2003,
-          "rating": 7.6,
-          "overview": "NCIS（海军犯罪调查机构）是一部关于一支特工小组的动作剧集，这支小组隶属五角大楼的特别部门，肩负着调查任何有一丝证据证明与海军及海军陆战队人员有关的犯罪，且不论其级别或职位的高低。领导这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调查员与审问员是个机智、强硬并且为了完成任务愿意打破常规的人。直接受Gibbs领导的是Anthony DiNozzo特工，作为一名前重案组探员，其出色的本能来自于大量的调查经验。之后加入他们俩的是Kate Todd，一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。还有从事技术分析工作的Abby Sciuto，是一名天才科学家，她那黑色幽默与哥特风格的装扮相得益彰。新加入小队的是Timothy McGee，麻省理工学院（MIT，剧中经常会提到）的毕业生，他对电脑的精通使他在Gibbs率领的小组中成为一名见习特工。在小组背后默默支持的是法医Donald \\\"Ducky\\\" Mallard，他见多识广。从谋杀、间谍活动到恐怖活动、盗窃潜艇，这些特工们为了调查所有与海军及海军陆战队相关的犯罪活动，足迹遍布全世界。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/eNvZwtRpfdCFRECiaRfuC1DrVIu.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg"
+          "title": "梦魇绝镇",
+          "searchTitle": "梦魇绝镇",
+          "year": 2022,
+          "rating": 8.5,
+          "overview": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg"
         },
         {
           "title": "实习医生格蕾",
@@ -70,15 +79,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg"
         },
         {
-          "title": "梦魇绝镇",
-          "searchTitle": "梦魇绝镇",
-          "year": 2022,
-          "rating": 8.5,
-          "overview": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg"
-        },
-        {
           "title": "艾米丽在巴黎",
           "searchTitle": "艾米丽在巴黎",
           "year": 2020,
@@ -86,24 +86,6 @@
           "overview": "芝加哥市场营销主管艾米丽·库珀得到一份在巴黎供职的理想工作，她一面拥抱充满挑战的新生活，一面努力兼顾职业、友情和爱情。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/2J6vGuR0Ba7b9i2kTNdjPNQ43uj.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg"
-        },
-        {
-          "title": "梦响年代",
-          "searchTitle": "梦响年代",
-          "year": 2026,
-          "rating": 8.1,
-          "overview": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg"
-        },
-        {
-          "title": "WWE Raw",
-          "searchTitle": "WWE Raw",
-          "year": 1993,
-          "rating": 6.7,
-          "overview": "RAW是世界摔跤娱乐公司（World Wrestling Entertainment，简称：WWE）旗下历史最悠久的节目品牌。自1993年首播已已经播出了超过1000期，是北美职业体育历史上寿命最长的电视节目。“Raw is War”是Raw品牌最早的品牌含义。通俗地说，就是利用了War这样的一个单词来表现自己品牌节目的硬朗和激烈程度。由于顶尖选手的出色发挥，RAW这个品牌很快就深入人心，成为了WWE的标志。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
         },
         {
           "title": "JOJO的奇妙冒险",
@@ -115,6 +97,33 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg"
         },
         {
+          "title": "WWE Raw",
+          "searchTitle": "WWE Raw",
+          "year": 1993,
+          "rating": 6.7,
+          "overview": "RAW是世界摔跤娱乐公司（World Wrestling Entertainment，简称：WWE）旗下历史最悠久的节目品牌。自1993年首播已已经播出了超过1000期，是北美职业体育历史上寿命最长的电视节目。“Raw is War”是Raw品牌最早的品牌含义。通俗地说，就是利用了War这样的一个单词来表现自己品牌节目的硬朗和激烈程度。由于顶尖选手的出色发挥，RAW这个品牌很快就深入人心，成为了WWE的标志。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
+        },
+        {
+          "title": "梦响年代",
+          "searchTitle": "梦响年代",
+          "year": 2026,
+          "rating": 8.0,
+          "overview": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg"
+        },
+        {
+          "title": "咒术回战",
+          "searchTitle": "咒术回战",
+          "year": 2020,
+          "rating": 8.6,
+          "overview": "这是一个由人类负面情绪孕育出诅咒的世界。诅咒潜伏于日常，一旦失控便会夺走人的性命，而能够祓除诅咒的，只有咒术师。体格出众的高中生虎杖悠仁为救同伴，吞下了特级咒物“两面宿傩的手指”，成为宿傩的容器。在最强咒术师五条悟的引导下，他进入东京都立咒术高等专门学校，与伏黑惠、钉崎野蔷薇成为同学，踏上祓除诅咒、追寻“正确的死亡”的道路。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kdE1ALF5G6DFMyDU67AyyUklEtn.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg"
+        },
+        {
           "title": "绝命毒师",
           "searchTitle": "绝命毒师",
           "year": 2008,
@@ -122,15 +131,6 @@
           "overview": "高中化学教师沃尔特·怀特被诊断患有晚期癌症，为保障家人经济生活，他与学生杰西制毒贩毒，并逐渐坠落至万劫不复的深渊。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/rqliuvX7NdknSHu5qaSDfESplQi.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg"
-        },
-        {
-          "title": "无耻之徒",
-          "searchTitle": "无耻之徒",
-          "year": 2011,
-          "rating": 8.2,
-          "overview": "拥有六个孩子的单身父亲弗兰克和孩子们生活在周围到处是酒鬼、乞丐和罪犯的最底层社区。他收入不高，整天酗酒，根本不管儿女们的死活，不到20岁的大女儿菲欧娜不得不承担起照顾五个弟妹以及养家糊口的责任。跨过宿醉的父亲身体争抢着偷来的早餐；凌晨4点大开着摇滚乐狂欢；纵容邻居在他们的楼梯上做爱；这个热闹非凡的家庭忙碌、自由、无法无天、充满冒险。他们拥有的不多，但他们懂得生活中最重要的是什么……",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/4nHMIFszYhqI4rg4EsYBQ0UhCrQ.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/3w1iNNuMiFVDDUyycJoSAFksjc7.jpg"
         }
       ]
     },
@@ -138,6 +138,15 @@
       "key": "netflix_new",
       "label": "奈飞新剧",
       "shows": [
+        {
+          "title": "瘾领韩流：韩国毒祸大解析",
+          "searchTitle": "瘾领韩流：韩国毒祸大解析",
+          "year": 2026,
+          "rating": 7.6,
+          "overview": "这部调查类纪录片系列深入探查韩国毒品相关犯罪背后的关系网络和运作体系。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/384JHMMHf4JqBl5bAgdYNAitlQM.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
+        },
         {
           "title": "缉影",
           "searchTitle": "缉影",
@@ -187,7 +196,7 @@
           "title": "国民Quiz",
           "searchTitle": "国民Quiz",
           "year": 2026,
-          "rating": 5.6,
+          "rating": 5.7,
           "overview": "赢了就能实现任何愿望，输了就得强制劳动。在平行世界的日本，愤恨少女和反抗人士锁定国民问答节目的招牌主持人，全国顿时大乱。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/mThG1g4sGys1Os3kciE6VDwiErq.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
@@ -205,7 +214,7 @@
           "title": "梦响年代",
           "searchTitle": "梦响年代",
           "year": 2026,
-          "rating": 8.1,
+          "rating": 8.0,
           "overview": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg"
@@ -238,6 +247,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/lZzdHFrZiExhcKGWLMOjQt3k5Nq.jpg"
         },
         {
+          "title": "十二月风起时",
+          "searchTitle": "十二月风起时",
+          "year": 2026,
+          "rating": 9.1,
+          "overview": "四位来自哥伦比亚上流社会的女子挑战传统规范，发现唯有正视欲望，才能主宰自己的命运。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/4Mmzj6FzKNHRGk4awouD9MwRL14.jpg"
+        },
+        {
           "title": "相爱的重量",
           "searchTitle": "相爱的重量",
           "year": 2026,
@@ -245,24 +263,6 @@
           "overview": "三代人的爱情故事交织展开。情侣们追寻真爱，努力化解婚姻危机，也不得不面对家庭期望，而过去的选择也影响着他们能否收获幸福。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/4s67urgzQmFGt1h09m9slwLzdyc.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
-        },
-        {
-          "title": "火焰女皇",
-          "searchTitle": "火焰女皇",
-          "year": 2026,
-          "rating": 5.8,
-          "overview": "提帕亚王室血脉夺走她的父亲与王国。如今阿南蒂公主誓言复仇，不惜一切代价夺回王位。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/fGfQ4icGbx0cKijv3R5N2YrZsfP.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/gOlp7Cnb5TWwZAoyy4D7Bvq1P2l.jpg"
-        },
-        {
-          "title": "Pride and Prejudice",
-          "searchTitle": "Pride and Prejudice",
-          "year": 2026,
-          "rating": 6.4,
-          "overview": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
         }
       ]
     },
@@ -412,24 +412,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg"
         },
         {
-          "title": "法律与秩序：特殊受害者",
-          "searchTitle": "法律与秩序：特殊受害者",
-          "year": 1999,
-          "rating": 8.0,
-          "overview": "被残忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想用心但每每力有未迨的父母、杵在社会家庭人际边缘人性的灰色地带。SVU每回总是触动那块让人无从防备的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害者、同性恋、精神病患），每个人都多少有些经验感触的亲子、家庭关系。不见得得是多复杂的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了不舍得看到无恢复希望的孩子继续受到病痛折磨而毅然决定停止呼吸器，哪怕这将使自己已因杀罪被起诉的母亲？是以就算这是再滥情的一种搬演、操控，每每总还是让观众溃不成军...",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/aRsqepBpM6QcwiAhOE1fWkpAnO5.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
-        },
-        {
-          "title": "法律与秩序",
-          "searchTitle": "法律与秩序",
-          "year": 1990,
-          "rating": 7.3,
-          "overview": "本片融警匪与法庭于一体的电视剧，片中讲述的犯罪基本原于真实生活，往往是近期报纸上的头条新闻。节目分为两部分，上半部分介绍警察研究现场，征询证人，提审嫌疑犯等一系列的侦破活动，后半部分详尽记录了案件侦破的后期工作，案件转交到检查官手里，检查官衡量案情，起诉，直到庭审，节奏紧凑，扣人心弦。由于最终坏人不一定被绳之于法，所以观众看的时候往往暗自捏一把汗。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/lI6PP0ct9PV87MQweejpBIPzWOU.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg"
-        },
-        {
           "title": "律政巨人",
           "searchTitle": "律政巨人",
           "year": 2016,
@@ -437,6 +419,15 @@
           "overview": "曾经叱咤法庭的律师比利·麦克布莱德，如今事业尽毁、意志消沉。当他重新拿起法律武器，接连挑战权势滔天的企业与利益集团，在追寻真相、伸张正义的过程中，也不得不面对自己的过去与内心困境。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/Agr1CId69UdE8DcGiyL1iNsCYlo.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/ypWZ3iWt16kOoXfaD7KzgPqa8Bl.jpg"
+        },
+        {
+          "title": "法律与秩序：特殊受害者",
+          "searchTitle": "法律与秩序：特殊受害者",
+          "year": 1999,
+          "rating": 8.0,
+          "overview": "被残忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想用心但每每力有未迨的父母、杵在社会家庭人际边缘人性的灰色地带。SVU每回总是触动那块让人无从防备的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害者、同性恋、精神病患），每个人都多少有些经验感触的亲子、家庭关系。不见得得是多复杂的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了不舍得看到无恢复希望的孩子继续受到病痛折磨而毅然决定停止呼吸器，哪怕这将使自己已因杀罪被起诉的母亲？是以就算这是再滥情的一种搬演、操控，每每总还是让观众溃不成军...",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/aRsqepBpM6QcwiAhOE1fWkpAnO5.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
         },
         {
           "title": "大楼里只有谋杀",
@@ -455,6 +446,15 @@
           "overview": "Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lucy Chen，将会与John有感情发展。Afton Williamson饰演刚被提升为训练警官的Talia Bishop，第一个被指派给她训练的就是菜鸟John﹑ Eric Winter饰演咄咄逼人的训练警官Tim Bradford﹑Richard T. Jones饰演警长Wade Grey，身为警局监管警官的他与John成了死对头。Titus Makin饰演热心的菜鸟Jackson West警官，他父亲是洛杉矶警局的高层指挥官。Alyssa Diaz饰演希望当上警探的训练警官Angela，不过当Jackson West被指派给她时倒成了麻烦，因为他的父亲可是对警局有发言权。Mercedes Mason饰演警监Zoe Andersen，主角那自信无礼的指挥警官。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg"
+        },
+        {
+          "title": "法律与秩序",
+          "searchTitle": "法律与秩序",
+          "year": 1990,
+          "rating": 7.3,
+          "overview": "本片融警匪与法庭于一体的电视剧，片中讲述的犯罪基本原于真实生活，往往是近期报纸上的头条新闻。节目分为两部分，上半部分介绍警察研究现场，征询证人，提审嫌疑犯等一系列的侦破活动，后半部分详尽记录了案件侦破的后期工作，案件转交到检查官手里，检查官衡量案情，起诉，直到庭审，节奏紧凑，扣人心弦。由于最终坏人不一定被绳之于法，所以观众看的时候往往暗自捏一把汗。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/lI6PP0ct9PV87MQweejpBIPzWOU.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg"
         },
         {
           "title": "海军罪案调查处",
@@ -493,6 +493,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg"
         },
         {
+          "title": "梦魇绝镇",
+          "searchTitle": "梦魇绝镇",
+          "year": 2022,
+          "rating": 8.5,
+          "overview": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg"
+        },
+        {
           "title": "实习医生格蕾",
           "searchTitle": "实习医生格蕾",
           "year": 2005,
@@ -511,15 +520,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg"
         },
         {
-          "title": "梦魇绝镇",
-          "searchTitle": "梦魇绝镇",
-          "year": 2022,
-          "rating": 8.5,
-          "overview": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg"
-        },
-        {
           "title": "艾米丽在巴黎",
           "searchTitle": "艾米丽在巴黎",
           "year": 2020,
@@ -535,15 +535,6 @@
       "label": "英剧",
       "shows": [
         {
-          "title": "阿甘妙世界",
-          "searchTitle": "阿甘妙世界",
-          "year": 2011,
-          "rating": 8.5,
-          "overview": "口香糖沃特森的生活，一只 12 岁的猫，在埃尔莫尔上中学。 在他的宠物、养兄弟和最好的朋友达尔文沃特森的陪伴下，他经常发现自己卷入了城市周围的各种恶作剧，在此期间他与各种家庭成员互动：阿奈斯、理查德和妮可沃特森，以及其他各种市民。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg"
-        },
-        {
           "title": "骇人命案事件簿",
           "searchTitle": "骇人命案事件簿",
           "year": 1997,
@@ -551,6 +542,15 @@
           "overview": "《骇人命案事件簿》是英国独立电视台制作的一部长青推理电影集，取材于英国当代推理小说家Caroline Graham的作品，该剧以总督察Tom Barnaby以及他的年轻拍档Troy为主干，讲述二人凭借机智抽丝剥茧，悉破复杂凶案的故事 ，此外这两个人在查案过程中所不时表现出的幽默机智、亦庄亦谐也是此片受欢迎的原因之一。全剧在英国南部白金汉郡取景拍摄，漂亮的小村庄充满了浓浓的英伦风味，与命案本身的骇人听闻形成强烈反衬，为英式推理迷以及克里斯蒂小说爱好者们的必看之作。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/lAFBd4y5aTPj9GskvvO4osloSsR.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg"
+        },
+        {
+          "title": "阿甘妙世界",
+          "searchTitle": "阿甘妙世界",
+          "year": 2011,
+          "rating": 8.5,
+          "overview": "口香糖沃特森的生活，一只 12 岁的猫，在埃尔莫尔上中学。 在他的宠物、养兄弟和最好的朋友达尔文沃特森的陪伴下，他经常发现自己卷入了城市周围的各种恶作剧，在此期间他与各种家庭成员互动：阿奈斯、理查德和妮可沃特森，以及其他各种市民。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg"
         },
         {
           "title": "MobLand",
@@ -571,15 +571,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/vcFW09U4834DyFOeRZpsx9x1D3S.jpg"
         },
         {
-          "title": "小猪佩奇",
-          "searchTitle": "小猪佩奇",
-          "year": 2004,
-          "rating": 6.5,
-          "overview": "佩奇是一只可爱的粉红色小猪，她有一个名叫乔治的弟弟，乔治不喜欢吃蔬菜，最喜欢的东西是巧克力蛋糕和恐龙。猪爸爸有着一个胖胖的大肚子，在一家绘图公司上班，他的上司兔先生的女儿和佩奇同在一间幼儿园上学。猪妈妈喜欢做蛋糕，而它们一家人全部都喜欢的事情，就是穿上各自的靴子，在泥坑里跳来跳去！佩奇和乔治在幼儿园里有着一大群快乐的好朋友们，它们的老师是慈祥善良的羚羊夫人。在老师和朋友们的陪伴下，小猪佩奇的每一天都是如此的快乐和幸福！",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/e7qeAsiGBSbu7dxTV3hf4jzjPvF.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg"
-        },
-        {
           "title": "Slow Horses",
           "searchTitle": "Slow Horses",
           "year": 2022,
@@ -589,13 +580,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg"
         },
         {
-          "title": "加冕街",
-          "searchTitle": "加冕街",
-          "year": 1960,
-          "rating": 5.2,
-          "overview": "英国播放时间最长的超级电视肥皂剧（ITV台）。因五十周年剧庆，编剧让其临时转型为灾难剧，目前全街处于灾后重建阶段。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
+          "title": "小猪佩奇",
+          "searchTitle": "小猪佩奇",
+          "year": 2004,
+          "rating": 6.5,
+          "overview": "佩奇是一只可爱的粉红色小猪，她有一个名叫乔治的弟弟，乔治不喜欢吃蔬菜，最喜欢的东西是巧克力蛋糕和恐龙。猪爸爸有着一个胖胖的大肚子，在一家绘图公司上班，他的上司兔先生的女儿和佩奇同在一间幼儿园上学。猪妈妈喜欢做蛋糕，而它们一家人全部都喜欢的事情，就是穿上各自的靴子，在泥坑里跳来跳去！佩奇和乔治在幼儿园里有着一大群快乐的好朋友们，它们的老师是慈祥善良的羚羊夫人。在老师和朋友们的陪伴下，小猪佩奇的每一天都是如此的快乐和幸福！",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/e7qeAsiGBSbu7dxTV3hf4jzjPvF.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg"
         },
         {
           "title": "天堂岛疑云",
@@ -607,31 +598,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg"
         },
         {
-          "title": "奇",
-          "searchTitle": "奇",
-          "year": 2003,
-          "rating": 7.9,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9zWVsauqP7GM9E1N9WDYVf9CWe3.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/ikS12cRIPV1ZDVmCVKMNfMmow9Y.jpg"
-        },
-        {
-          "title": "格拉汉姆·诺顿秀",
-          "searchTitle": "格拉汉姆·诺顿秀",
-          "year": 2007,
-          "rating": 7.2,
-          "overview": "每周，名人嘉宾与爱尔兰喜剧演员格雷厄姆·诺顿一同聊起当周世界各地的热点，调侃并评述各大新闻头条，节目尾声常有乐队或音乐人登台演出。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/vrbqaBXB8AALynQzpWz6JdCPEJS.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg"
-        },
-        {
-          "title": "浴血黑帮",
-          "searchTitle": "浴血黑帮",
-          "year": 2013,
-          "rating": 8.5,
-          "overview": "《浴血黑帮》讲述了战后伯明翰地区传奇黑帮家族Peaky Blinders的故事。时间要追溯到1919年，家族成员有一大嗜好，就是将剃刀刀片缝进他们帽子的帽檐之间，这也是“剃刀党”的名称由来。斯里安·墨菲将饰演一名残酷的黑帮份子Tommy Shelby ，是家族兄弟的领袖，嗜血无情。在那个时代，退伍军人、革命者和罪犯，都在社会底层挣扎生存。而当贝尔法斯特的警方负责人开始介入时，Tommy和他的黑帮势力制造出的恐怖统治开始了倾斜。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/mhyx0L2FCoUY7j64kAKMBvOvXLK.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg"
+          "title": "加冕街",
+          "searchTitle": "加冕街",
+          "year": 1960,
+          "rating": 5.2,
+          "overview": "英国播放时间最长的超级电视肥皂剧（ITV台）。因五十周年剧庆，编剧让其临时转型为灾难剧，目前全街处于灾后重建阶段。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
         },
         {
           "title": "大侦探波洛",
@@ -643,6 +616,42 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/pnQ08fj12f5g4cnZ0hzN6cx6BjS.jpg"
         },
         {
+          "title": "黑镜",
+          "searchTitle": "黑镜",
+          "year": 2011,
+          "rating": 8.3,
+          "overview": "《黑镜》（英语：Black Mirror）是一部由查理·布鲁克创作的英国独立单元剧，该剧展现现代社会发展，特别是对新技术利用的副作用，其中的每一集是独立的，背景通常设置在架空的现实或不久的将来，并以黑暗和讽刺的语气和或轻或重的实验感来表现剧情。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/cF9V4PXhgRztl7g7nOJqFHvgeHT.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/dg3OindVAGZBjlT3xYKqIAdukPL.jpg"
+        },
+        {
+          "title": "奇",
+          "searchTitle": "奇",
+          "year": 2003,
+          "rating": 7.9,
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/9zWVsauqP7GM9E1N9WDYVf9CWe3.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/ikS12cRIPV1ZDVmCVKMNfMmow9Y.jpg"
+        },
+        {
+          "title": "浴血黑帮",
+          "searchTitle": "浴血黑帮",
+          "year": 2013,
+          "rating": 8.5,
+          "overview": "《浴血黑帮》讲述了战后伯明翰地区传奇黑帮家族Peaky Blinders的故事。时间要追溯到1919年，家族成员有一大嗜好，就是将剃刀刀片缝进他们帽子的帽檐之间，这也是“剃刀党”的名称由来。斯里安·墨菲将饰演一名残酷的黑帮份子Tommy Shelby ，是家族兄弟的领袖，嗜血无情。在那个时代，退伍军人、革命者和罪犯，都在社会底层挣扎生存。而当贝尔法斯特的警方负责人开始介入时，Tommy和他的黑帮势力制造出的恐怖统治开始了倾斜。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/mhyx0L2FCoUY7j64kAKMBvOvXLK.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg"
+        },
+        {
+          "title": "格拉汉姆·诺顿秀",
+          "searchTitle": "格拉汉姆·诺顿秀",
+          "year": 2007,
+          "rating": 7.2,
+          "overview": "每周，名人嘉宾与爱尔兰喜剧演员格雷厄姆·诺顿一同聊起当周世界各地的热点，调侃并评述各大新闻头条，节目尾声常有乐队或音乐人登台演出。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/vrbqaBXB8AALynQzpWz6JdCPEJS.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg"
+        },
+        {
           "title": "呼叫助产士",
           "searchTitle": "呼叫助产士",
           "year": 2012,
@@ -650,15 +659,6 @@
           "overview": "该剧讲述了20世纪50年代在伦敦东区贫困地区工作的一群助产士的生活，根据Jennifer Worth的畅销回忆录改编。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/lOjD0tchHYggfivnVTnQ6sZ924F.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/a600KQ3DdQUQl5LewN5imbL0BaF.jpg"
-        },
-        {
-          "title": "巅峰拍档",
-          "searchTitle": "巅峰拍档",
-          "year": 2002,
-          "rating": 7.6,
-          "overview": "《Top Gear》是英国BBC电视台出品的一档汽车节目，虽然是一个汽车节目，但它相对于平时我们在电视上看到的“汽车杂志”之类的广告或节目有着天堂与地狱之间的差。思维跳跃的编导，好莱坞水平的专业摄影，匪夷所思的试车创意，还有那三个闻名世界的大嘴和一位从不说话的神秘试车手Stig。观看Top Gear，你不仅是在看一个单纯的汽车节目，很多时候更像是在欣赏一部令你热血沸腾的大制作电影。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/aqM6QnuhSXzjHlKbXyKUqxaGiWu.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/bJROfBstoARn6vOqqPylYLpGYDH.jpg"
         }
       ]
     },
@@ -715,7 +715,7 @@
           "title": "梦响年代",
           "searchTitle": "梦响年代",
           "year": 2026,
-          "rating": 8.1,
+          "rating": 8.0,
           "overview": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg"
@@ -739,15 +739,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/c8dm74uPCMA27iKAR1WnHKTsI9h.jpg"
         },
         {
-          "title": "鱿鱼游戏",
-          "searchTitle": "鱿鱼游戏",
-          "year": 2021,
-          "rating": 7.8,
-          "overview": "数百名经济拮据的人接受了一个奇怪的邀请，参加儿童游戏比赛。在这场游戏中，有诱人的奖金，也有致命的高风险。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/inoYYVS8vn6LWo4NRqatVfboYTV.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/2meX1nMdScFOoV4370rqHWKmXhY.jpg"
-        },
-        {
           "title": "两天一夜",
           "searchTitle": "两天一夜",
           "year": 2007,
@@ -755,6 +746,15 @@
           "overview": "《两天一夜》韩国KBS出品的电视综艺节目。2007年8月5日节目正式更名为《Happy Sunday - 两天一夜》（简称《两天一夜》）。\n\n　　节目以“真实体验野生，走遍韩国美丽的地方”为宗旨，成功跻身为韩国家喻户晓的综艺节目。两天一夜于2007年8月5日播放第一集，直到2012年2月26日为第一季的结束。\n\n　　两天一夜制作目的是通过主持人之间的互动、游戏，介绍韩国各地值得一游的地方、美食等等，当中不少地方是正没落、被忽略的，都会因为收视高的两天一夜而被重新带动当地的旅游业。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/id8DadRLPgv38eMVgqFruKbJ112.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/sDoSavurRsckAldstpCvUs30A6P.jpg"
+        },
+        {
+          "title": "鱿鱼游戏",
+          "searchTitle": "鱿鱼游戏",
+          "year": 2021,
+          "rating": 7.8,
+          "overview": "数百名经济拮据的人接受了一个奇怪的邀请，参加儿童游戏比赛。在这场游戏中，有诱人的奖金，也有致命的高风险。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/inoYYVS8vn6LWo4NRqatVfboYTV.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/2meX1nMdScFOoV4370rqHWKmXhY.jpg"
         },
         {
           "title": "信号",
@@ -766,13 +766,22 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg"
         },
         {
-          "title": "朱蒙",
-          "searchTitle": "朱蒙",
-          "year": 2006,
-          "rating": 7.4,
-          "overview": "公元前108年，汉武帝依靠铁器的优势灭了卫氏朝鲜，设立汉四郡。失去国家的朝鲜游民们被编入4个汉王朝部队或邻近的部落中。解慕漱（许俊浩饰）是游民的首领之一，他率领多勿郡对敌汉朝，但在汉朝铁骑军队面前无可奈何。夫余王解夫娄为了自保而设计将解慕漱献给汉军。听说解慕漱战死，河伯族的女儿，解慕漱心爱的女人柳花（吴妍秀饰）悲痛欲绝。柳花生下了她与解慕漱的骨肉朱蒙（宋一国饰）。曾和解慕漱并肩作战的好兄弟金蛙（全光烈饰）投靠了汉朝，娶了一直思慕解慕漱的柳花夫人为妻。金蛙在爱憎和负罪感的复杂感情下将解慕漱的儿子朱蒙抚养成人。朱蒙与召西奴（韩惠珍饰）命运地相遇了，爱情、野心、尊严、梦想，他们创造了韩民族最了不起的历史 。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/sf8L7pdTjvFkZtAMq05twYkVO3i.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/lTMZILzENFZm9b0Qs6ry4Rg6Z7T.jpg"
+          "title": "铁拳教育",
+          "searchTitle": "铁拳教育",
+          "year": 2026,
+          "rating": 9.3,
+          "overview": "在校园暴力猖獗、教师权威瓦解且恐龙家长无理解干涉的崩坏世界中，政府为了重整教育体制，依法创立了特殊机构“教权保护局”。当学校陷入常规手段无法解决的混乱失序时，特勤小组便会奉命出动。他们获准在必要时不惜逾越法律规范，使出课本上绝对不会教的强硬暴力与非常规手段，展开拳拳到肉的黑色幽默反击。这群特勤队员无所不用其极，誓言要对越界的失控学生、失格教师及傲慢家长实施痛快的“铁拳教育”，以恶制恶地夺回崩塌的教育正义与崩溃的校园秩序。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/4GMm608cmS7lmfxLCe2yo9iYoAX.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/sGitHICLzIQQBiwE67lZLy6W67u.jpg"
+        },
+        {
+          "title": "六龙飞天",
+          "searchTitle": "六龙飞天",
+          "year": 2015,
+          "rating": 7.1,
+          "overview": "李成桂（千浩振饰）为了正式的投身政治启程去往开京，李芳远（刘亚仁饰）也跟随着父亲去了开京。来到开京的李芳远看到了置百姓死活于不顾只为自己填饱肚子的权文势族，无法抑制住自己内心的愤怒。原本就对于李成桂的政界出仕很警惕的李仁谦（崔钟元饰）将李成桂邀请到自己家里并举办了宴会，在宴会上李仁谦给他看了以他背叛了曾经像兄弟一样的赵小生（安吉强饰）为题材的街头剧。在宴会结束后李成桂为了让李仁谦保守自己背叛赵末生的秘密，向李仁谦低下了头，李芳远目击到了这一幕",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/iTfqTrA7Pf1cNhOgjTYRO0ptm59.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/mUdN4k4ryXfptQTn9xfUmj4hNmE.jpg"
         },
         {
           "title": "浪漫医生金师傅",
@@ -782,15 +791,6 @@
           "overview": "手术成功率97%、被誉为神之手的外科医生夫勇周因其超凡的天赋和实力而名声大振，并获得“金师傅”的称号。曾经坐拥金钱与名誉的他，却突然从医学界消失，隐居在乡下简陋的石垣医院。在石垣医院里，金师傅与各有原委到来的姜东柱和尹瑞静相遇，并成为了他们的导师。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/3mY7kkXa4HFNLZf7y2E56r7yeEe.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/cmk8d1e1GxrwTaau0Tj4zm1osm0.jpg"
-        },
-        {
-          "title": "铁拳教育",
-          "searchTitle": "铁拳教育",
-          "year": 2026,
-          "rating": 9.3,
-          "overview": "在校园暴力猖獗、教师权威瓦解且恐龙家长无理解干涉的崩坏世界中，政府为了重整教育体制，依法创立了特殊机构“教权保护局”。当学校陷入常规手段无法解决的混乱失序时，特勤小组便会奉命出动。他们获准在必要时不惜逾越法律规范，使出课本上绝对不会教的强硬暴力与非常规手段，展开拳拳到肉的黑色幽默反击。这群特勤队员无所不用其极，誓言要对越界的失控学生、失格教师及傲慢家长实施痛快的“铁拳教育”，以恶制恶地夺回崩塌的教育正义与崩溃的校园秩序。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/4GMm608cmS7lmfxLCe2yo9iYoAX.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/sGitHICLzIQQBiwE67lZLy6W67u.jpg"
         }
       ]
     },
@@ -835,15 +835,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg"
         },
         {
-          "title": "蜡笔小新",
-          "searchTitle": "蜡笔小新",
-          "year": 1992,
-          "rating": 7.7,
-          "overview": "讲述5岁野原新之助的日常生活趣事...",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/p8Jp0neF6Q0DaEDLWOVGA3hAD7T.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/2vEu810kBAgeyEvIYsCbNpPl4mf.jpg"
-        },
-        {
           "title": "宝可梦",
           "searchTitle": "宝可梦",
           "year": 1997,
@@ -851,6 +842,15 @@
           "overview": "真新镇的少年年满10岁之后，就可以得到训练宝可梦的资格。10岁的少年小智以成为最厉害的宝可梦大师为目标，即将踏上修行之旅。小智因为早上赖床迟到，险些失去挑选最初的宝可梦的资格，无奈下他领走了一只被挑剩下的宝可梦——皮卡丘。皮卡丘又名电鼠，虽然长相可爱，但性格含羞内向却又不亲近人类，稍有不满就乱放电电人，暴躁的脾气让小智吃尽了苦头。大木博士把宝可梦图鉴和精灵球作为践行礼物送给了小智。在小智和皮卡丘的前方，宝可梦的世界有许多谜题和探险在等着他们，迎接他们的到底是光明还是黑暗，小智能否如愿成为宝可梦大师呢？",
           "posterUrl": "https://image.tmdb.org/t/p/w500/gemtXLOh5qM39jrLxYFPt7knrUU.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg"
+        },
+        {
+          "title": "蜡笔小新",
+          "searchTitle": "蜡笔小新",
+          "year": 1992,
+          "rating": 7.7,
+          "overview": "讲述5岁野原新之助的日常生活趣事...",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/p8Jp0neF6Q0DaEDLWOVGA3hAD7T.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/2vEu810kBAgeyEvIYsCbNpPl4mf.jpg"
         },
         {
           "title": "哆啦A梦",
@@ -871,22 +871,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
         },
         {
-          "title": "相棒",
-          "searchTitle": "相棒",
-          "year": 2002,
-          "rating": 7.5,
-          "overview": "《相棒》是日本朝日电视台与东映株式会社联合制作的系列刑事电视剧，由老牌演员水谷丰主演，主要讲述杉下右京和他的搭档组成的只有2个人的特命系破解无数疑案的故事。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/nhMLqPtIgVMQhyO1O39YQFdiJAW.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg"
-        },
-        {
-          "title": "忍者小灵精",
-          "searchTitle": "忍者小灵精",
-          "year": 1981,
-          "rating": 6.5,
-          "overview": "讲述了知名忍者服部半藏的后代、伊贺流的少年忍者服部贯蔵，为了修行，寄居在东京的三叶健一家中，故事正是描述了忍术优秀的服部和学习运动都很差劲的普通少年三叶健一之间的友情。同时，由于忍术出现在了现代社会，也引起了各种各样的骚动，闹出了不少的笑话。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9PUkpvq0wJnJ2M00dtgxKn6LptB.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/tJF9M5niAnb4fm881PGc2GwS0e1.jpg"
+          "title": "爆旋陀螺 击爆战魂",
+          "searchTitle": "爆旋陀螺 击爆战魂",
+          "year": 2016,
+          "rating": 8.3,
+          "overview": "战斗陀螺是世界上最受欢迎的陀螺战斗专用玩具，会随着陀螺手的热情在对战盘互相碰撞。而霸旋陀螺 爆刃对决就是一群少年把梦想寄托在陀螺上面奋战的故事。除了讲述热爱战斗陀螺的少年苍井霸斗成为陀螺手及他长大后遇见新时代主角的经历，也会讲述新主角因为开展有血有泪的成长旅程而遇到的人。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/5P85e9qPnJBu1umNrDRzvagu3Gf.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/w7PYFLVjf19azUbkJmFxid0sIt3.jpg"
         },
         {
           "title": "龙珠Z",
@@ -898,22 +889,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/ydf1CeiBLfdxiyNTpskM0802TKl.jpg"
         },
         {
-          "title": "决斗大师",
-          "searchTitle": "决斗大师",
+          "title": "相棒",
+          "searchTitle": "相棒",
           "year": 2002,
-          "rating": 6.2,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/t5ijeKzOukACRktUfbjuMIlqwfr.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/1xlpfYGGFXOlYqQSUlFKEv4hqbt.jpg"
-        },
-        {
-          "title": "爆旋陀螺 击爆战魂",
-          "searchTitle": "爆旋陀螺 击爆战魂",
-          "year": 2016,
-          "rating": 8.3,
-          "overview": "战斗陀螺是世界上最受欢迎的陀螺战斗专用玩具，会随着陀螺手的热情在对战盘互相碰撞。而霸旋陀螺 爆刃对决就是一群少年把梦想寄托在陀螺上面奋战的故事。除了讲述热爱战斗陀螺的少年苍井霸斗成为陀螺手及他长大后遇见新时代主角的经历，也会讲述新主角因为开展有血有泪的成长旅程而遇到的人。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/5P85e9qPnJBu1umNrDRzvagu3Gf.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/w7PYFLVjf19azUbkJmFxid0sIt3.jpg"
+          "rating": 7.5,
+          "overview": "《相棒》是日本朝日电视台与东映株式会社联合制作的系列刑事电视剧，由老牌演员水谷丰主演，主要讲述杉下右京和他的搭档组成的只有2个人的特命系破解无数疑案的故事。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/nhMLqPtIgVMQhyO1O39YQFdiJAW.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg"
         },
         {
           "title": "鲁邦三世",
@@ -923,6 +905,24 @@
           "overview": "“鲁邦三世”是日本动漫界的传奇，有不死传说之喻，漫画作者加藤一彦(Monkey Punch)曾表示，鲁邦三世的冒险精神是他一生追求的，身为漫画家的他，主要的休闲活动就是创作，所有的梦想、幻想都在“鲁邦三世”实现。猴子拳将鲁邦三世塑造成一个让人无法讨厌的怪盗，让读者羡慕鲁邦三世逍遥的生活。鲁邦一行周游于世界各地，不时重操盗窃的老本行。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/l8Vq3rUG3xYwySPVUx5dkjSaesi.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+        },
+        {
+          "title": "决斗大师",
+          "searchTitle": "决斗大师",
+          "year": 2002,
+          "rating": 6.2,
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/t5ijeKzOukACRktUfbjuMIlqwfr.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/1xlpfYGGFXOlYqQSUlFKEv4hqbt.jpg"
+        },
+        {
+          "title": "JOJO的奇妙冒险",
+          "searchTitle": "JOJO的奇妙冒险",
+          "year": 2012,
+          "rating": 8.5,
+          "overview": "《JOJO的奇妙冒险》改编自荒木飞吕彦的同名漫画，故事横跨百余年，围绕命运紧密相连的乔斯达家族展开。19世纪的英国，贵族少年乔纳森·乔斯达与野心勃勃的迪奥·布兰度因神秘的石鬼面而走向宿命对决，乔斯达家族与DIO延续百年的恩怨也由此开始。  从石鬼面与波纹气功，到替身能力的觉醒，乔斯达家族的后裔们在不同时代、不同国度面对愈发危险的敌人。他们中有英国绅士、纽约的街头少年、日本高中生、意大利黑帮成员、身陷美国监狱的少女，也有远赴1890年美国参加横跨大陆赛马大赛的瘫痪骑手。  面对吸血鬼、古代生物、替身使者以及企图重塑世界秩序的对手，继承“JOJO”之名的人们凭借勇气、智慧与牢不可破的羁绊，不断迎接命运的挑战，书写这场跨越世代的壮阔冒险。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/v3tg5I7DkyXjSVgV0MINbNaeR12.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg"
         }
       ]
     },
@@ -949,15 +949,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/cTCn2EO69SERNfhaezJMoqBom4G.jpg"
         },
         {
-          "title": "完美世界",
-          "searchTitle": "完美世界",
-          "year": 2021,
-          "rating": 8.0,
-          "overview": "本作动画改编自起点白金作者辰东遮天三部曲的第二部——完美世界。他为修道而生，为应劫而至，他身化亿万血雨，洒落万古岁月，经历无数时空的熬炼，岁月长河的洗礼，他化万古，他化自在。看男主石昊如何一生极致辉煌，造就无尽传说。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/jmMPrBt9HlevKiQtVBolF0tG8D1.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/4p7aGtF4eZLtCFVLdTKAqLb9UMf.jpg"
-        },
-        {
           "title": "凡人修仙传",
           "searchTitle": "凡人修仙传",
           "year": 2020,
@@ -967,31 +958,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/8NIvQY34tNPc4txNeym2zEYk9ek.jpg"
         },
         {
-          "title": "仙逆",
-          "searchTitle": "仙逆",
-          "year": 2023,
-          "rating": 8.4,
-          "overview": "改编自耳根同名小说《仙逆》，讲述了乡村平凡少年王林以心中之感动，逆仙而修，求的不仅是长生，更多的是摆脱那背后的蝼蚁之身。他坚信道在人为，以平庸的资质踏入修真仙途，历经坎坷风雨，凭着其聪睿的心智，一步一步走向巅峰，凭一己之力，扬名修真界。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/zlJ4dqSnoraUSB821BZEGUcveP9.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/crn53sSGWRZ8wAtEGso52nepEkz.jpg"
-        },
-        {
-          "title": "吞噬星空",
-          "searchTitle": "吞噬星空",
-          "year": 2020,
-          "rating": 8.6,
-          "overview": "RR病毒席卷全球，受感染的动物异变为恐怖怪兽，人类文明几近毁灭。在绝境中，人类筑起高墙，建立基地市作为最后的堡垒。这段至暗岁月，被称为\"大涅槃时期\"。灾难也催生了进化——人类体质在极端环境下飞速突破，尚武之风兴起，那些站在巅峰的强者，被称为\"武者\"。18岁的罗峰即将高考，却因一场怪兽袭击改变了命运。当军方束手无策时，一名武者挺身而出，以一己之力守护了整座城市。那一刻，罗峰暗下决心——他也要成为武者，守护所爱之人。出身贫寒的他没有退路，唯有以命相搏。在一次次生死磨砺中，罗峰不断突破极限，扛起家庭的重担，也扛起了守护人类的使命。末日之下，他与无数武者并肩而战。怪兽环伺，人类能否绝地反击？",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/dShQsQFLSivwCIRjC7crsnznPXY.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/lDVOl7wTFUIqwlSrWsGjBCHt3fQ.jpg"
-        },
-        {
-          "title": "欢乐颂",
-          "searchTitle": "欢乐颂",
-          "year": 2016,
-          "rating": 6.5,
-          "overview": "国际大都会上海，霓虹闪烁，人头攒动。多少年轻人从四面八方云集十里洋场，追寻着似乎触手可及的事业、爱情和梦想。在一个名为“欢乐颂”的小区，居住着五个年龄相仿的女孩子，分别是合租一套房的供职外企的“胡同公主”樊胜美（蒋欣饰 ）、家境良好的乖乖女关雎尔（乔欣 饰）、来自小城市的普通上班族邱莹莹（杨紫 饰），另外还有集美貌、智商事业于一身的海归女安迪（刘涛 饰）和古灵精怪的富二代曲筱绡（王子文 饰）。俗话说“三个女人一台戏”，更何况是五个有着不同性格、背景和人生经历的青春女孩。她们相互碰撞，彼此依偎，共同讲述了繁华城市中女孩子们的奋斗物语。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9dl4t6r20hIOmwa1iY5w2CEOy38.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/zod4ZmqjOioiPfKqLfAFl4e6xof.jpg"
+          "title": "完美世界",
+          "searchTitle": "完美世界",
+          "year": 2021,
+          "rating": 8.0,
+          "overview": "本作动画改编自起点白金作者辰东遮天三部曲的第二部——完美世界。他为修道而生，为应劫而至，他身化亿万血雨，洒落万古岁月，经历无数时空的熬炼，岁月长河的洗礼，他化万古，他化自在。看男主石昊如何一生极致辉煌，造就无尽传说。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/qsGfmqz8MJyuL3SuwpQ0RwG9Otm.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/4p7aGtF4eZLtCFVLdTKAqLb9UMf.jpg"
         },
         {
           "title": "大秦帝国",
@@ -1003,6 +976,24 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/4NKo41HuTuP0QAypvu2kTJkZIE8.jpg"
         },
         {
+          "title": "仙逆",
+          "searchTitle": "仙逆",
+          "year": 2023,
+          "rating": 8.4,
+          "overview": "改编自耳根同名小说《仙逆》，讲述了乡村平凡少年王林以心中之感动，逆仙而修，求的不仅是长生，更多的是摆脱那背后的蝼蚁之身。他坚信道在人为，以平庸的资质踏入修真仙途，历经坎坷风雨，凭着其聪睿的心智，一步一步走向巅峰，凭一己之力，扬名修真界。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/zlJ4dqSnoraUSB821BZEGUcveP9.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/crn53sSGWRZ8wAtEGso52nepEkz.jpg"
+        },
+        {
+          "title": "欢乐颂",
+          "searchTitle": "欢乐颂",
+          "year": 2016,
+          "rating": 6.5,
+          "overview": "国际大都会上海，霓虹闪烁，人头攒动。多少年轻人从四面八方云集十里洋场，追寻着似乎触手可及的事业、爱情和梦想。在一个名为“欢乐颂”的小区，居住着五个年龄相仿的女孩子，分别是合租一套房的供职外企的“胡同公主”樊胜美（蒋欣饰 ）、家境良好的乖乖女关雎尔（乔欣 饰）、来自小城市的普通上班族邱莹莹（杨紫 饰），另外还有集美貌、智商事业于一身的海归女安迪（刘涛 饰）和古灵精怪的富二代曲筱绡（王子文 饰）。俗话说“三个女人一台戏”，更何况是五个有着不同性格、背景和人生经历的青春女孩。她们相互碰撞，彼此依偎，共同讲述了繁华城市中女孩子们的奋斗物语。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/9dl4t6r20hIOmwa1iY5w2CEOy38.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/zod4ZmqjOioiPfKqLfAFl4e6xof.jpg"
+        },
+        {
           "title": "庆余年",
           "searchTitle": "庆余年",
           "year": 2019,
@@ -1012,31 +1003,31 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/u1CqlLecfpcuOaugKi3ol9gDQHJ.jpg"
         },
         {
-          "title": "神印王座",
-          "searchTitle": "神印王座",
-          "year": 2022,
-          "rating": 8.6,
-          "overview": "六千年前，魔神皇枫秀与七十二根魔神柱从天而降，所有生物沾染魔神柱散发的气息，立刻会变异成魔族生物，人类随之进入黑暗年代。随后，人类强者自行组织六大圣殿，阻挡魔族前进的脚步，逐渐形成人魔共存的局面。主角龙皓晨，为救母加入六大圣殿之一的骑士圣殿成为一名骑士，在一步步成长冒险中，奇遇，诡计，命运般的爱情与友情不断在他身上上演。龙皓晨坚守骑士精神，通过自己的人格与努力，赢得他人认可。他先是与六大圣殿其他天才少年组成“1号猎魔团”对抗魔族，为人类的生存与尊严奋战。同时不惜献出生命，守护自己的伙伴与最珍贵的爱人。而世界的局势变化难测，更多的阴谋在酝酿，更深的秘密也等着他却揭开。而最终龙皓晨是否能赢得神印王座的认可，登上骑士圣殿的最高荣耀，同时他又是否能面对所有真相揭开的那一刻，化解整个世界最大的危机，一切都有待揭晓。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/3VoqjhxCtsDMKKdeJdm89AMdcTX.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/9fOsc3Hmvy6G5Hw8tTOGRFGWp73.jpg"
-        },
-        {
-          "title": "一念永恒",
-          "searchTitle": "一念永恒",
+          "title": "吞噬星空",
+          "searchTitle": "吞噬星空",
           "year": 2020,
-          "rating": 8.9,
-          "overview": "平凡少年白小纯为追求长生之法踏入修仙界，在灵溪宗、血溪宗等宗门中，依靠顽皮机智与非凡机缘不断成长，最终揭开永恒之谜的核心秘密。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/xvQxlqKfoJlKTnqRnkmIRmrYl6N.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/8kjea5G7lMYRit7U9rSOLLZZOUh.jpg"
+          "rating": 8.6,
+          "overview": "RR病毒席卷全球，受感染的动物异变为恐怖怪兽，人类文明几近毁灭。在绝境中，人类筑起高墙，建立基地市作为最后的堡垒。这段至暗岁月，被称为\"大涅槃时期\"。灾难也催生了进化——人类体质在极端环境下飞速突破，尚武之风兴起，那些站在巅峰的强者，被称为\"武者\"。18岁的罗峰即将高考，却因一场怪兽袭击改变了命运。当军方束手无策时，一名武者挺身而出，以一己之力守护了整座城市。那一刻，罗峰暗下决心——他也要成为武者，守护所爱之人。出身贫寒的他没有退路，唯有以命相搏。在一次次生死磨砺中，罗峰不断突破极限，扛起家庭的重担，也扛起了守护人类的使命。末日之下，他与无数武者并肩而战。怪兽环伺，人类能否绝地反击？",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/dShQsQFLSivwCIRjC7crsnznPXY.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/lDVOl7wTFUIqwlSrWsGjBCHt3fQ.jpg"
         },
         {
-          "title": "斗罗大陆",
-          "searchTitle": "斗罗大陆",
-          "year": 2018,
-          "rating": 8.0,
-          "overview": "唐门外门弟子唐三，因偷学内门绝学为唐门所不容，以另外一个身份来到了另一个世界，一个属于武魂的世界，名叫斗罗大陆。这里没有魔法，没有斗气，没有武术，却有神奇的武魂。这里的每个人，在自己六岁的时候，都会在武魂殿中令武魂觉醒。武魂有动物，有植物，有器物，武魂可以辅助人们的日常生活。而其中一些特别出色的武魂却可以用来修炼并进行战斗，这个职业，是斗罗大陆上最为强大也是最荣耀的职业“魂师”。 小小的唐三在圣魂村开始了他的魂师修炼之路，并萌生了振兴唐门的梦想。当唐门暗器来到斗罗大陆，当唐三武魂觉醒，他能否在这片武魂的世界再铸唐门的辉煌？",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/apAcmACYNWwSFKafCSNTafYU7UY.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/9URu8gMwjwjtSAUbaAevlIjYqSs.jpg"
+          "title": "漫长的季节",
+          "searchTitle": "漫长的季节",
+          "year": 2023,
+          "rating": 8.9,
+          "overview": "小城桦林，出租司机王响做梦也没想到，他还有机会遇到一个他此生最想遇到，又最怕遇到的人。是仇人还是故人？遇到了就得有交代，给自己，也给儿子。 彼时，火车司机王响意气风发，开的了二十挂的钢铁巨兽却管不好鸡毛蒜皮的三口小家，工厂摇摇欲坠，危机处处紧逼。 一包身份未明的碎尸像一块石头砸在桦林的水面上，也砸在王响的头脑里，这片涟漪一荡就是20年，荡到秋叶泛黄，从未停歇。 迷失的父亲，死亡的恋人、重逢的老友，因一个未解的谜题被困在三个不同的时代里，只为追寻一个跨越了过去、现在、未来的真相，当谜底揭开时，时空融为一体，在漫长的季节里只剩命运的挽歌。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/tJLiKDYdfMskFkJXV1HnaQAdpGf.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/uaSyTpaECG7nXcDSkFWLw70mDX.jpg"
+        },
+        {
+          "title": "三国",
+          "searchTitle": "三国",
+          "year": 2010,
+          "rating": 8.1,
+          "overview": "东汉末年，朝纲混乱。内有董卓巨奸权倾朝野，专横跋扈；外有黄巾军起义，撼动社稷。时有曹操韬光养晦，欲为国除害。逃出京城后，曹操与各地诸侯袁绍、刘备、孙坚等二十路豪杰会盟，共同讨伐董卓。几番征战，董卓最终死于义子吕布之手。此时大汉气数将近，英雄豪杰皆觊觎天下，因此上演了群雄逐鹿的争霸大戏。关羽、张飞、诸葛亮、周瑜、夏侯渊、陆逊、姜维、司马懿等风云人物相继入世，魏、蜀、吴三分天下，千古传奇流传至今……",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/nx8r4hBNddMT0cTYbvAV4ttrE2v.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/nOvohp6CvEpHbSPiDg9q8ZsEMh9.jpg"
         },
         {
           "title": "画江湖之不良人",
@@ -1048,13 +1039,22 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/d16l4tj30LoA88kFd3qZLdyRZhF.jpg"
         },
         {
-          "title": "还珠格格",
-          "searchTitle": "还珠格格",
-          "year": 1998,
-          "rating": 7.6,
-          "overview": "紫薇（林心如 饰）偕丫环金锁（范冰冰 饰）带着乾隆（张铁林 饰）留给母亲的信物，从江南来到京城想与乾隆相认，发现进宫面圣根本无门，走投无路之际，她们遇上女飞贼小燕子（赵薇 饰），与之结为好友，不想因机缘巧合，本热心为紫薇帮忙的小燕子被乾隆错认为是自己女儿。为庆贺重获爱女，乾隆举行祭天 酬神仪式，仪仗队伍行经市街时被紫薇、金锁看到，紫薇太过激动昏倒在地，被大学士福伦之子福尔康（周杰 饰）所救，得知紫薇身世后，福家人将其收留，其后，紫薇在福尔康的安排下终又与小燕子见面，众人开始为紫薇与乾隆相认一事作种种安排，而在这一过程中，紫薇与福尔康，小燕子与五阿哥永琪（苏有朋 饰）也开始了爱情之旅。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/bmZHyAqZ2kUaWYRuQLAch3Q8DGl.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/b6lZg69n0pejkK6LTGIcCqEGFns.jpg"
+          "title": "将夜",
+          "searchTitle": "将夜",
+          "year": 2018,
+          "rating": 7.5,
+          "overview": "大唐边军宁缺带着小侍女桑桑来到帝都，调查十三年前灭门奇冤，一番努力考入至高学府书院，步入世间强者行列。荒人南迁，带来七卷天书的秘密，传说中的永夜将至，权倾天下的西陵神殿、神秘消逝的荒原魔宗、暗流涌动的燕唐边境、烂柯寺的血雨腥风，宁缺与桑桑卷入了昊天倾覆人间的劫难。世间动荡、英雄辈出，夫子、书院兄弟、书痴、道痴、花痴，隆庆皇子、知守观主、皇帝、将军、公主、各路修行强者、乃至普通的军人、少年，这注定是一个平凡人谱写的不平凡事迹，是世人对不公平命运吹响的战斗号角，是一个关于爱情、友情和信念的故事。  　　《将夜》终将至，花开彼岸天。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/q8kBDPvFvEOdCqCC2ZkdPpb7xKo.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/BEFRywZsOvGloyhPNczhnNlRqw.jpg"
+        },
+        {
+          "title": "斗罗大陆",
+          "searchTitle": "斗罗大陆",
+          "year": 2018,
+          "rating": 8.0,
+          "overview": "唐门外门弟子唐三，因偷学内门绝学为唐门所不容，以另外一个身份来到了另一个世界，一个属于武魂的世界，名叫斗罗大陆。这里没有魔法，没有斗气，没有武术，却有神奇的武魂。这里的每个人，在自己六岁的时候，都会在武魂殿中令武魂觉醒。武魂有动物，有植物，有器物，武魂可以辅助人们的日常生活。而其中一些特别出色的武魂却可以用来修炼并进行战斗，这个职业，是斗罗大陆上最为强大也是最荣耀的职业“魂师”。 小小的唐三在圣魂村开始了他的魂师修炼之路，并萌生了振兴唐门的梦想。当唐门暗器来到斗罗大陆，当唐三武魂觉醒，他能否在这片武魂的世界再铸唐门的辉煌？",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/apAcmACYNWwSFKafCSNTafYU7UY.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/9URu8gMwjwjtSAUbaAevlIjYqSs.jpg"
         }
       ]
     },
@@ -1090,15 +1090,6 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/4fVwc77cov2q9i0szzYhlkAaqza.jpg"
         },
         {
-          "title": "蜡笔小新",
-          "searchTitle": "蜡笔小新",
-          "year": 1992,
-          "rating": 7.7,
-          "overview": "讲述5岁野原新之助的日常生活趣事...",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/p8Jp0neF6Q0DaEDLWOVGA3hAD7T.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/2vEu810kBAgeyEvIYsCbNpPl4mf.jpg"
-        },
-        {
           "title": "宝可梦",
           "searchTitle": "宝可梦",
           "year": 1997,
@@ -1106,6 +1097,15 @@
           "overview": "真新镇的少年年满10岁之后，就可以得到训练宝可梦的资格。10岁的少年小智以成为最厉害的宝可梦大师为目标，即将踏上修行之旅。小智因为早上赖床迟到，险些失去挑选最初的宝可梦的资格，无奈下他领走了一只被挑剩下的宝可梦——皮卡丘。皮卡丘又名电鼠，虽然长相可爱，但性格含羞内向却又不亲近人类，稍有不满就乱放电电人，暴躁的脾气让小智吃尽了苦头。大木博士把宝可梦图鉴和精灵球作为践行礼物送给了小智。在小智和皮卡丘的前方，宝可梦的世界有许多谜题和探险在等着他们，迎接他们的到底是光明还是黑暗，小智能否如愿成为宝可梦大师呢？",
           "posterUrl": "https://image.tmdb.org/t/p/w500/gemtXLOh5qM39jrLxYFPt7knrUU.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg"
+        },
+        {
+          "title": "蜡笔小新",
+          "searchTitle": "蜡笔小新",
+          "year": 1992,
+          "rating": 7.7,
+          "overview": "讲述5岁野原新之助的日常生活趣事...",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/p8Jp0neF6Q0DaEDLWOVGA3hAD7T.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/2vEu810kBAgeyEvIYsCbNpPl4mf.jpg"
         },
         {
           "title": "哆啦A梦",
@@ -1117,13 +1117,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/6oVBODwFvbDJczBFlf4J930jKZg.jpg"
         },
         {
-          "title": "名侦探柯南",
-          "searchTitle": "名侦探柯南",
-          "year": 1996,
-          "rating": 8.0,
-          "overview": "高中生侦探工藤新一与毛利兰在游乐园游玩时发现两个行动诡异的黑衣男子，便跟踪他们，不料被灌下一种叫「APTX4869」的神秘毒药，然而因为药物副作用，新一的身体竟回到孩童状态。为不使周围的人受到牵连，他化名为「江户川柯南」，寄住在毛利兰家中，用阿笠博士发明的手表型麻醉枪让毛利小五郎睡着，接着用蝴蝶结变声器模仿他的声音来进行推理，解决了许多案件，并一直寻找着黑衣组织的人的下落，希望有朝一日将其绳之以法，并变回原来的样子。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/mCfswh8wgMW8rzUrSEdviUGu5Ax.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
+          "title": "超级飞侠",
+          "searchTitle": "超级飞侠",
+          "year": 2014,
+          "rating": 6.3,
+          "overview": "讲述了飞机机器人乐迪与一群称为“超级飞侠”的小伙伴环游世界，为小朋友递送包裹，并帮助他们解决困难的故事。作品最大的特点是每一集发生的城市都不同，用精美的画面展现了世界多元文化，例如名胜、建筑、语言、节日和美食等。故事传递着善良、勇敢、欢乐和友爱，让孩子跟随乐迪在每一次新的神奇之旅中，可以开阔眼界并认识到多彩绚丽的地球家园。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/ozgBKl9sNxlyHeDLx9U99rp6VhP.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg"
         },
         {
           "title": "恶搞之家",
@@ -1135,6 +1135,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg"
         },
         {
+          "title": "名侦探柯南",
+          "searchTitle": "名侦探柯南",
+          "year": 1996,
+          "rating": 8.0,
+          "overview": "高中生侦探工藤新一与毛利兰在游乐园游玩时发现两个行动诡异的黑衣男子，便跟踪他们，不料被灌下一种叫「APTX4869」的神秘毒药，然而因为药物副作用，新一的身体竟回到孩童状态。为不使周围的人受到牵连，他化名为「江户川柯南」，寄住在毛利兰家中，用阿笠博士发明的手表型麻醉枪让毛利小五郎睡着，接着用蝴蝶结变声器模仿他的声音来进行推理，解决了许多案件，并一直寻找着黑衣组织的人的下落，希望有朝一日将其绳之以法，并变回原来的样子。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/mCfswh8wgMW8rzUrSEdviUGu5Ax.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
+        },
+        {
           "title": "辛普森一家",
           "searchTitle": "辛普森一家",
           "year": 1989,
@@ -1144,31 +1153,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg"
         },
         {
-          "title": "阿甘妙世界",
-          "searchTitle": "阿甘妙世界",
-          "year": 2011,
-          "rating": 8.5,
-          "overview": "口香糖沃特森的生活，一只 12 岁的猫，在埃尔莫尔上中学。 在他的宠物、养兄弟和最好的朋友达尔文沃特森的陪伴下，他经常发现自己卷入了城市周围的各种恶作剧，在此期间他与各种家庭成员互动：阿奈斯、理查德和妮可沃特森，以及其他各种市民。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg"
-        },
-        {
-          "title": "超级飞侠",
-          "searchTitle": "超级飞侠",
-          "year": 2014,
-          "rating": 6.3,
-          "overview": "讲述了飞机机器人乐迪与一群称为“超级飞侠”的小伙伴环游世界，为小朋友递送包裹，并帮助他们解决困难的故事。作品最大的特点是每一集发生的城市都不同，用精美的画面展现了世界多元文化，例如名胜、建筑、语言、节日和美食等。故事传递着善良、勇敢、欢乐和友爱，让孩子跟随乐迪在每一次新的神奇之旅中，可以开阔眼界并认识到多彩绚丽的地球家园。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/ozgBKl9sNxlyHeDLx9U99rp6VhP.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg"
-        },
-        {
-          "title": "忍者小灵精",
-          "searchTitle": "忍者小灵精",
-          "year": 1981,
-          "rating": 6.5,
-          "overview": "讲述了知名忍者服部半藏的后代、伊贺流的少年忍者服部贯蔵，为了修行，寄居在东京的三叶健一家中，故事正是描述了忍术优秀的服部和学习运动都很差劲的普通少年三叶健一之间的友情。同时，由于忍术出现在了现代社会，也引起了各种各样的骚动，闹出了不少的笑话。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9PUkpvq0wJnJ2M00dtgxKn6LptB.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/tJF9M5niAnb4fm881PGc2GwS0e1.jpg"
+          "title": "爆旋陀螺 击爆战魂",
+          "searchTitle": "爆旋陀螺 击爆战魂",
+          "year": 2016,
+          "rating": 8.3,
+          "overview": "战斗陀螺是世界上最受欢迎的陀螺战斗专用玩具，会随着陀螺手的热情在对战盘互相碰撞。而霸旋陀螺 爆刃对决就是一群少年把梦想寄托在陀螺上面奋战的故事。除了讲述热爱战斗陀螺的少年苍井霸斗成为陀螺手及他长大后遇见新时代主角的经历，也会讲述新主角因为开展有血有泪的成长旅程而遇到的人。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/5P85e9qPnJBu1umNrDRzvagu3Gf.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/w7PYFLVjf19azUbkJmFxid0sIt3.jpg"
         },
         {
           "title": "龙珠Z",
@@ -1178,6 +1169,15 @@
           "overview": "龙珠 Z 是龙珠系列中的第二部，根据日本著名漫画家鸟山明的同名《龙珠》漫画改编，于 1989 年 4 月 19 日在日本富士电视台首播 1996 年 1 月 31 日播放完毕。改编于漫画中第 195 篇-第 519 篇，因为这期间鸟山明的漫画风格转为超激战，而且故事也和前 194 篇风格没有太大关联，因此由东映动画公司改编成为独立的动画片。题目中的“Z”为鸟山明所取，字母表最后一个字母，意为“结束”。\n\n故事发生于“龙珠”后五年的世界，讲述悟空和伙伴们保卫地球的故事。总共分为九个篇幅：赛亚人篇（第 1 话–第 35 话）、那美克星篇（第 36 话~第 74 话）、弗利萨篇（第 75 话~第 107 话）、魔凶星篇（第 108 话～第 117 话）、人造人篇（第 118 话～第 139 话）、沙鲁游戏篇（第 140 话～第 194 话）、那个世界的武道会篇（第 195 话～第 199 话）、赛亚超人篇（第 200 话～第 219 话）及魔人布欧篇（第 220 话～第 291 话）。其中“魔凶星篇”及“那个世界的武道会篇”是电视动画原创故事。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/f2zhRLqwRLrKhEMeIM7Z5buJFo3.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/ydf1CeiBLfdxiyNTpskM0802TKl.jpg"
+        },
+        {
+          "title": "鲁邦三世",
+          "searchTitle": "鲁邦三世",
+          "year": 1971,
+          "rating": 8.0,
+          "overview": "“鲁邦三世”是日本动漫界的传奇，有不死传说之喻，漫画作者加藤一彦(Monkey Punch)曾表示，鲁邦三世的冒险精神是他一生追求的，身为漫画家的他，主要的休闲活动就是创作，所有的梦想、幻想都在“鲁邦三世”实现。猴子拳将鲁邦三世塑造成一个让人无法讨厌的怪盗，让读者羡慕鲁邦三世逍遥的生活。鲁邦一行周游于世界各地，不时重操盗窃的老本行。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/l8Vq3rUG3xYwySPVUx5dkjSaesi.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
         },
         {
           "title": "决斗大师",
@@ -1231,6 +1231,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/fv3K9SWlXQaCzVsnh6RnzLu84xA.jpg"
         },
         {
+          "title": "扯淡电影史",
+          "searchTitle": "扯淡电影史",
+          "year": 2026,
+          "rating": 7.6,
+          "overview": "戴安·摩根将再次饰演菲洛梅娜·孔克，出演查理·布鲁克打造的全新系列。这将是孔克迄今为止最“光鲜亮丽”的一次亮相。她将追溯电影的发展史，从摄影机的发明、20 世纪 60 年代的新潮电影人，到 CGI 技术的出现，以及 AI 的未来发展。孔克将坐在凹凸不平的座椅上，吃着不新鲜的爆米花，试图揭开这一切的神秘面纱，并自问：电影究竟从何而来？为什么会出现？它想要什么？又为什么不能告诉我们？",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg"
+        },
+        {
           "title": "地平线",
           "searchTitle": "地平线",
           "year": 1964,
@@ -1238,15 +1247,6 @@
           "overview": "《地平线》讲述了惊人的科学故事，揭开了神秘的面纱，揭示了你从未见过的世界。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/uX8pic7asQBdnwMB9QjPvTsn1Dw.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/3q7cCjq2cEcYjuOIpL46n11l1Gs.jpg"
-        },
-        {
-          "title": "위대한 수업, 그레이트 마인즈",
-          "searchTitle": "위대한 수업, 그레이트 마인즈",
-          "year": 2021,
-          "rating": 5.2,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/lj46PSaBziqCqbGXlmnXN325biA.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/qZ7CdO7rkH0KyCxvZBoP4Mm2cQL.jpg"
         },
         {
           "title": "自然",
@@ -1276,22 +1276,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/hjtCNgiDAChuDNtXdy8aSGvAg7.jpg"
         },
         {
-          "title": "Bares für Rares",
-          "searchTitle": "Bares für Rares",
-          "year": 2013,
-          "rating": 7.5,
+          "title": "위대한 수업, 그레이트 마인즈",
+          "searchTitle": "위대한 수업, 그레이트 마인즈",
+          "year": 2021,
+          "rating": 5.2,
           "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/j9SzcU00nl64FdgLs4otaHBfRkj.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/wNzhjVcigBJx3dATrlEmaoKbRpx.jpg"
-        },
-        {
-          "title": "这个老房子",
-          "searchTitle": "这个老房子",
-          "year": 1979,
-          "rating": 5.8,
-          "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/eKLaK1pivbX2z9aLev8IG2I9WG.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/zBTKswHgCoQ58SUreY1qh94fhFE.jpg"
+          "posterUrl": "https://image.tmdb.org/t/p/w500/lj46PSaBziqCqbGXlmnXN325biA.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/qZ7CdO7rkH0KyCxvZBoP4Mm2cQL.jpg"
         },
         {
           "title": "远古外星人",
@@ -1303,22 +1294,31 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/vBk9KQW01pJJfn3wAL2MJgTMch1.jpg"
         },
         {
-          "title": "扯淡电影史",
-          "searchTitle": "扯淡电影史",
-          "year": 2026,
-          "rating": 7.6,
-          "overview": "戴安·摩根将再次饰演菲洛梅娜·孔克，出演查理·布鲁克打造的全新系列。这将是孔克迄今为止最“光鲜亮丽”的一次亮相。她将追溯电影的发展史，从摄影机的发明、20 世纪 60 年代的新潮电影人，到 CGI 技术的出现，以及 AI 的未来发展。孔克将坐在凹凸不平的座椅上，吃着不新鲜的爆米花，试图揭开这一切的神秘面纱，并自问：电影究竟从何而来？为什么会出现？它想要什么？又为什么不能告诉我们？",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg"
+          "title": "这个老房子",
+          "searchTitle": "这个老房子",
+          "year": 1979,
+          "rating": 5.8,
+          "overview": "",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/eKLaK1pivbX2z9aLev8IG2I9WG.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/zBTKswHgCoQ58SUreY1qh94fhFE.jpg"
         },
         {
-          "title": "Snapped",
-          "searchTitle": "Snapped",
-          "year": 2004,
-          "rating": 7.8,
+          "title": "东张西望",
+          "searchTitle": "东张西望",
+          "year": 2005,
+          "rating": 7.2,
+          "overview": "《東張西望》（英語：Scoop）是電視廣播有限公司的一個綜合資訊節目。\n\n節目內容以娛樂新聞及藝人貼身追訪為主，亦會穿插無線電視劇集和藝員的最新動向。而部份娛樂新聞內容片段會在翌日的《娛樂直播》重播。\n\n本節目由2005年6月6日起，逢星期一至五19:30-20:00（香港時間）於翡翠台播出，並於2019年3月3日起更改為每天播映，並於myTV（後為myTV SUPER）提供「節目重溫」。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/qo6y0XvSBlKM3XCbYVdcR3a6qyQ.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/aCiXh5QX6bg0BtpFEBXKaZYScB4.jpg"
+        },
+        {
+          "title": "Bares für Rares",
+          "searchTitle": "Bares für Rares",
+          "year": 2013,
+          "rating": 7.5,
           "overview": "",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/46YGiC5kJhX6ArAwOR8ONwCTgck.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/2JnYs1mNl63cfwPPqlnwZwsF74r.jpg"
+          "posterUrl": "https://image.tmdb.org/t/p/w500/j9SzcU00nl64FdgLs4otaHBfRkj.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/wNzhjVcigBJx3dATrlEmaoKbRpx.jpg"
         }
       ]
     },
@@ -1327,33 +1327,6 @@
       "label": "悬疑犯罪",
       "shows": [
         {
-          "title": "法律与秩序：特殊受害者",
-          "searchTitle": "法律与秩序：特殊受害者",
-          "year": 1999,
-          "rating": 8.0,
-          "overview": "被残忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想用心但每每力有未迨的父母、杵在社会家庭人际边缘人性的灰色地带。SVU每回总是触动那块让人无从防备的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害者、同性恋、精神病患），每个人都多少有些经验感触的亲子、家庭关系。不见得得是多复杂的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了不舍得看到无恢复希望的孩子继续受到病痛折磨而毅然决定停止呼吸器，哪怕这将使自己已因杀罪被起诉的母亲？是以就算这是再滥情的一种搬演、操控，每每总还是让观众溃不成军...",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/aRsqepBpM6QcwiAhOE1fWkpAnO5.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
-        },
-        {
-          "title": "刑事侦查局",
-          "searchTitle": "刑事侦查局",
-          "year": 1998,
-          "rating": 5.4,
-          "overview": "刑事侦缉处的敬业团队致力于破解孟买最棘手、最复杂的案件，为此甘愿顶着巨大的风险。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg"
-        },
-        {
-          "title": "法律与秩序",
-          "searchTitle": "法律与秩序",
-          "year": 1990,
-          "rating": 7.3,
-          "overview": "本片融警匪与法庭于一体的电视剧，片中讲述的犯罪基本原于真实生活，往往是近期报纸上的头条新闻。节目分为两部分，上半部分介绍警察研究现场，征询证人，提审嫌疑犯等一系列的侦破活动，后半部分详尽记录了案件侦破的后期工作，案件转交到检查官手里，检查官衡量案情，起诉，直到庭审，节奏紧凑，扣人心弦。由于最终坏人不一定被绳之于法，所以观众看的时候往往暗自捏一把汗。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/lI6PP0ct9PV87MQweejpBIPzWOU.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg"
-        },
-        {
           "title": "律政巨人",
           "searchTitle": "律政巨人",
           "year": 2016,
@@ -1361,6 +1334,15 @@
           "overview": "曾经叱咤法庭的律师比利·麦克布莱德，如今事业尽毁、意志消沉。当他重新拿起法律武器，接连挑战权势滔天的企业与利益集团，在追寻真相、伸张正义的过程中，也不得不面对自己的过去与内心困境。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/Agr1CId69UdE8DcGiyL1iNsCYlo.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/ypWZ3iWt16kOoXfaD7KzgPqa8Bl.jpg"
+        },
+        {
+          "title": "法律与秩序：特殊受害者",
+          "searchTitle": "法律与秩序：特殊受害者",
+          "year": 1999,
+          "rating": 8.0,
+          "overview": "被残忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想用心但每每力有未迨的父母、杵在社会家庭人际边缘人性的灰色地带。SVU每回总是触动那块让人无从防备的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害者、同性恋、精神病患），每个人都多少有些经验感触的亲子、家庭关系。不见得得是多复杂的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了不舍得看到无恢复希望的孩子继续受到病痛折磨而毅然决定停止呼吸器，哪怕这将使自己已因杀罪被起诉的母亲？是以就算这是再滥情的一种搬演、操控，每每总还是让观众溃不成军...",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/aRsqepBpM6QcwiAhOE1fWkpAnO5.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
         },
         {
           "title": "大楼里只有谋杀",
@@ -1372,13 +1354,13 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
         },
         {
-          "title": "名侦探柯南",
-          "searchTitle": "名侦探柯南",
-          "year": 1996,
-          "rating": 8.0,
-          "overview": "高中生侦探工藤新一与毛利兰在游乐园游玩时发现两个行动诡异的黑衣男子，便跟踪他们，不料被灌下一种叫「APTX4869」的神秘毒药，然而因为药物副作用，新一的身体竟回到孩童状态。为不使周围的人受到牵连，他化名为「江户川柯南」，寄住在毛利兰家中，用阿笠博士发明的手表型麻醉枪让毛利小五郎睡着，接着用蝴蝶结变声器模仿他的声音来进行推理，解决了许多案件，并一直寻找着黑衣组织的人的下落，希望有朝一日将其绳之以法，并变回原来的样子。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/mCfswh8wgMW8rzUrSEdviUGu5Ax.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
+          "title": "刑事侦查局",
+          "searchTitle": "刑事侦查局",
+          "year": 1998,
+          "rating": 5.4,
+          "overview": "刑事侦缉处的敬业团队致力于破解孟买最棘手、最复杂的案件，为此甘愿顶着巨大的风险。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg"
         },
         {
           "title": "菜鸟老警",
@@ -1388,6 +1370,15 @@
           "overview": "Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lucy Chen，将会与John有感情发展。Afton Williamson饰演刚被提升为训练警官的Talia Bishop，第一个被指派给她训练的就是菜鸟John﹑ Eric Winter饰演咄咄逼人的训练警官Tim Bradford﹑Richard T. Jones饰演警长Wade Grey，身为警局监管警官的他与John成了死对头。Titus Makin饰演热心的菜鸟Jackson West警官，他父亲是洛杉矶警局的高层指挥官。Alyssa Diaz饰演希望当上警探的训练警官Angela，不过当Jackson West被指派给她时倒成了麻烦，因为他的父亲可是对警局有发言权。Mercedes Mason饰演警监Zoe Andersen，主角那自信无礼的指挥警官。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg"
+        },
+        {
+          "title": "法律与秩序",
+          "searchTitle": "法律与秩序",
+          "year": 1990,
+          "rating": 7.3,
+          "overview": "本片融警匪与法庭于一体的电视剧，片中讲述的犯罪基本原于真实生活，往往是近期报纸上的头条新闻。节目分为两部分，上半部分介绍警察研究现场，征询证人，提审嫌疑犯等一系列的侦破活动，后半部分详尽记录了案件侦破的后期工作，案件转交到检查官手里，检查官衡量案情，起诉，直到庭审，节奏紧凑，扣人心弦。由于最终坏人不一定被绳之于法，所以观众看的时候往往暗自捏一把汗。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/lI6PP0ct9PV87MQweejpBIPzWOU.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg"
         },
         {
           "title": "海军罪案调查处",
@@ -1408,6 +1399,24 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg"
         },
         {
+          "title": "名侦探柯南",
+          "searchTitle": "名侦探柯南",
+          "year": 1996,
+          "rating": 8.0,
+          "overview": "高中生侦探工藤新一与毛利兰在游乐园游玩时发现两个行动诡异的黑衣男子，便跟踪他们，不料被灌下一种叫「APTX4869」的神秘毒药，然而因为药物副作用，新一的身体竟回到孩童状态。为不使周围的人受到牵连，他化名为「江户川柯南」，寄住在毛利兰家中，用阿笠博士发明的手表型麻醉枪让毛利小五郎睡着，接着用蝴蝶结变声器模仿他的声音来进行推理，解决了许多案件，并一直寻找着黑衣组织的人的下落，希望有朝一日将其绳之以法，并变回原来的样子。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/mCfswh8wgMW8rzUrSEdviUGu5Ax.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
+        },
+        {
+          "title": "梦魇绝镇",
+          "searchTitle": "梦魇绝镇",
+          "year": 2022,
+          "rating": 8.5,
+          "overview": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg"
+        },
+        {
           "title": "骇人命案事件簿",
           "searchTitle": "骇人命案事件簿",
           "year": 1997,
@@ -1424,15 +1433,6 @@
           "overview": "犯罪心理研究小组隶属FBI，他们跨州行动，主要针对连环杀人案，从嫌疑人的犯罪心理和行为模式入手建立人物侧写，圈定罪犯的性别、年龄、职业特征、居住环境乃至成长经历，从而预测罪犯下一步行为，直至缉拿罪犯。他们的成员包括：高智商、强记忆力的少年天才斯拜瑟尔·瑞德博士——负责数据和资料分析；外冷内热的硬汉阿伦·哈奇——沟通能力极强，波多黎各小伙德里克·摩根——强制性犯罪行为专家；打扮招摇的小胖妹佩妮洛普·格西娅——数据库专家，美女媒体联络员JJ等，在老探员戴维·罗西带领下，飞往全美各地，展开一场场缉凶行动。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/drFXG1WmEXqgOcoI5SlxJtSitQA.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg"
-        },
-        {
-          "title": "梦魇绝镇",
-          "searchTitle": "梦魇绝镇",
-          "year": 2022,
-          "rating": 8.5,
-          "overview": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg"
         },
         {
           "title": "邪恶力量",
@@ -1489,7 +1489,7 @@
           "title": "雷·古恩：黑暗星城",
           "searchTitle": "雷·古恩：黑暗星城",
           "year": 2026,
-          "rating": 7.9,
+          "rating": 7.8,
           "overview": "在充满复古未来风格的大都会里，私家侦探雷·古恩被卷入一桩案件，牵涉到外星人、谋杀，以及全方位明星维纳斯·诺娃。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg"
@@ -1516,7 +1516,7 @@
           "title": "人生来点甜",
           "searchTitle": "人生来点甜",
           "year": 2026,
-          "rating": 7.7,
+          "rating": 7.6,
           "overview": "改编自莱诺雷·林赛的真实故事。一名来自芝加哥的女子放手一搏，开设了自己梦想中的烘焙店，而一次命中注定的邂逅让她的勇敢尝试获得了回报。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg"
@@ -1531,6 +1531,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg"
         },
         {
+          "title": "蜘蛛侠：平行宇宙",
+          "searchTitle": "蜘蛛侠：平行宇宙",
+          "year": 2018,
+          "rating": 8.4,
+          "overview": "布鲁克林少年迈尔斯·莫拉莱斯加入蜘蛛侠的行列，开启一个全新的蜘蛛侠宇宙。在这里，拥有蜘蛛侠身份的并非只有一个人。改编自漫威漫画旗下角色蜘蛛侠及相关漫画。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/ylS5mFW7M6ReUjKhbEI4N4xB5fA.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg"
+        },
+        {
           "title": "好莱坞往事",
           "searchTitle": "好莱坞往事",
           "year": 2019,
@@ -1540,6 +1549,15 @@
           "imageUrl": "https://image.tmdb.org/t/p/w1280/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg"
         },
         {
+          "title": "Top Gun: Maverick",
+          "searchTitle": "Top Gun: Maverick",
+          "year": 2022,
+          "rating": 8.1,
+          "overview": "海军顶尖飞行员皮特·“独行侠”·米切尔继续担任试飞员，拒绝晋升。在奉命训练一批顶尖毕业生执行特殊任务时，他遇到了已故战友“笨鹅”的儿子。面对过去的心结与未知的挑战，他必须带领队员完成一项生死任务。",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/aHniPlfAQykMFhmbUzfn5qtorC7.jpg",
+          "imageUrl": "https://image.tmdb.org/t/p/w1280/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg"
+        },
+        {
           "title": "真爱至上",
           "searchTitle": "真爱至上",
           "year": 2003,
@@ -1547,15 +1565,6 @@
           "overview": "这是一出10个爱情故事窜成的喜剧杂烩：失去母亲的小男孩终日郁郁寡欢，继父不知该如何安慰。当他得知继子喜欢上学校里最美的女孩，便热烈地鼓励儿子去追。小男孩为了赢得小女孩的关注，废寝忘食地练习架子鼓，只为了在圣诞节的晚会上能与她同台演出。勇敢的他，甚至为了最后的一记道别潇洒地突破机场的安检区。两个孩子的母亲面对了婚姻危机。丈夫感情出轨，把项链送给了别的女人，给她的，则仅是一张她热爱的女歌手的CD。她找了借口仓皇躲入卧室，在歌声中隐忍啜泣。转个身，又夸张地大笑着，迎向娇女爱子欢喜的面容。 丈夫最终幡然醒悟……如此的小故事共有十出，温暖你我的心。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/nB8wvhntaWFhIp9HSE1Oan7T858.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg"
-        },
-        {
-          "title": "蜘蛛侠：平行宇宙",
-          "searchTitle": "蜘蛛侠：平行宇宙",
-          "year": 2018,
-          "rating": 8.4,
-          "overview": "布鲁克林少年迈尔斯·莫拉莱斯加入蜘蛛侠的行列，开启一个全新的蜘蛛侠宇宙。在这里，拥有蜘蛛侠身份的并非只有一个人。改编自漫威漫画旗下角色蜘蛛侠及相关漫画。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/ylS5mFW7M6ReUjKhbEI4N4xB5fA.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg"
         },
         {
           "title": "绿毛怪格林奇",
@@ -1570,19 +1579,10 @@
           "title": "超级倒霉日",
           "searchTitle": "超级倒霉日",
           "year": 2026,
-          "rating": 6.4,
+          "rating": 6.3,
           "overview": "在人生中最糟糕最混乱的一天，单亲妈妈乔伊努力兑现对女儿的一个小小承诺。",
           "posterUrl": "https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
           "imageUrl": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
-        },
-        {
-          "title": "Top Gun: Maverick",
-          "searchTitle": "Top Gun: Maverick",
-          "year": 2022,
-          "rating": 8.1,
-          "overview": "海军顶尖飞行员皮特·“独行侠”·米切尔继续担任试飞员，拒绝晋升。在奉命训练一批顶尖毕业生执行特殊任务时，他遇到了已故战友“笨鹅”的儿子。面对过去的心结与未知的挑战，他必须带领队员完成一项生死任务。",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/aHniPlfAQykMFhmbUzfn5qtorC7.jpg",
-          "imageUrl": "https://image.tmdb.org/t/p/w1280/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg"
         }
       ]
     }
